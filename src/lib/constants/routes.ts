@@ -12,6 +12,7 @@ export const ROUTES = {
   AIRDROP: "/airdrop",
   MINIGAMES: "/minigames",
   TERMINOLOGY: "/terminology",
+  CODEX: "/codex",
   TOKENOMICS: "/tokenomics",
   TEAM: "/team",
 } as const;
@@ -26,6 +27,7 @@ export const NAV_ITEMS = [
 ] as const;
 
 export const PUBLIC_NAV_ITEMS = [
+  { label: "Petit Codex", href: ROUTES.CODEX, icon: "📖" },
   { label: "Terminology", href: ROUTES.TERMINOLOGY, icon: "📖" },
   { label: "Tokenomics", href: ROUTES.TOKENOMICS, icon: "📊" },
   { label: "Team", href: ROUTES.TEAM, icon: "👥" },

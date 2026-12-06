@@ -1,0 +1,2585 @@
+[
+  {
+    "id": "quick-drop",
+    "metadataId": "aqua-1",
+    "kind": "aqua",
+    "number": 1,
+    "name": "Quick Drop",
+    "archiveName": "Gota Rápida",
+    "rarity": "Common",
+    "miningPower": 50,
+    "starter": "nimble-nibble",
+    "skills": [
+      {
+        "id": "nimble-nibble",
+        "name": "Nimble Nibble",
+        "evolution": "Rapidjaw Snap"
+      },
+      {
+        "id": "tail-paddle",
+        "name": "Tail Paddle",
+        "evolution": "Crescent Fin"
+      },
+      {
+        "id": "pebble-skip",
+        "name": "Pebble Skip",
+        "evolution": "Skipping Cascade"
+      },
+      {
+        "id": "pocket-shoal",
+        "name": "Pocket Shoal",
+        "evolution": "Reef Microshoal"
+      },
+      {
+        "id": "gill-reflux",
+        "name": "Gill Reflux",
+        "evolution": "Twin Gill Undertow"
+      }
+    ],
+    "origin": "A reservoir clock skipped a beat when Quick Drop hatched. It has spent every shift since arriving just ahead of the bell, even when the bell is underwater.",
+    "mining": "Chases quicksilver traces of $CORE through hairline channels before the current can carry them away.",
+    "tactic": "Make a quick pass; do not linger beside the first Scammer you meet."
+  },
+  {
+    "id": "light-current",
+    "metadataId": "aqua-2",
+    "kind": "aqua",
+    "number": 2,
+    "name": "Light Current",
+    "archiveName": "Corriente Ligera",
+    "rarity": "Common",
+    "miningPower": 60,
+    "starter": "streamline-dart",
+    "skills": [
+      {
+        "id": "streamline-dart",
+        "name": "Streamline Dart",
+        "evolution": "Hydrofoil Entry"
+      },
+      {
+        "id": "breaststroke-sweep",
+        "name": "Breaststroke Sweep",
+        "evolution": "Twin Palm Current"
+      },
+      {
+        "id": "flip-turn",
+        "name": "Flip Turn",
+        "evolution": "Wallbreak Reversal"
+      },
+      {
+        "id": "flutter-kick",
+        "name": "Flutter Kick",
+        "evolution": "Rapidfin Cadence"
+      },
+      {
+        "id": "stroke-rhythm",
+        "name": "Stroke Rhythm",
+        "evolution": "Openwater Rhythm"
+      }
+    ],
+    "origin": "Light Current was the only Petit who could cross a still pool without disturbing the reflection. The other miners started following the wake they could not see.",
+    "mining": "Follows suspended $CORE grains along the gentlest current instead of stirring the whole seam.",
+    "tactic": "Read the lane and keep moving along its edge."
+  },
+  {
+    "id": "efficient-bubble",
+    "metadataId": "aqua-3",
+    "kind": "aqua",
+    "number": 3,
+    "name": "Efficient Bubble",
+    "archiveName": "Burbuja Eficiente",
+    "rarity": "Common",
+    "miningPower": 70,
+    "starter": "drift-bubble",
+    "skills": [
+      {
+        "id": "drift-bubble",
+        "name": "Drift Bubble",
+        "evolution": "Clinging Pearl"
+      },
+      {
+        "id": "foam-raft",
+        "name": "Foam Raft",
+        "evolution": "Seafoam Flotilla"
+      },
+      {
+        "id": "pressure-pair",
+        "name": "Pressure Pair",
+        "evolution": "Pearl Lens"
+      },
+      {
+        "id": "tide-valve",
+        "name": "Tide Valve",
+        "evolution": "Fourway Effervescence"
+      },
+      {
+        "id": "buoyant-seal",
+        "name": "Buoyant Seal",
+        "evolution": "Rising Pressure"
+      }
+    ],
+    "origin": "The crew thought Efficient Bubble was wasting its breath. At the end of the shift, every bubble returned carrying a grain that would have gone down the drain.",
+    "mining": "Floats loose $CORE out of sediment in a string of small collection bubbles.",
+    "tactic": "Give the opening space to develop rather than standing inside a crowd."
+  },
+  {
+    "id": "precise-jet",
+    "metadataId": "aqua-4",
+    "kind": "aqua",
+    "number": 4,
+    "name": "Precise Jet",
+    "archiveName": "Chorro Preciso",
+    "rarity": "Common",
+    "miningPower": 80,
+    "starter": "hydro-lock",
+    "skills": [
+      {
+        "id": "hydro-lock",
+        "name": "Hydro Lock",
+        "evolution": "Aquatic Interceptor"
+      },
+      {
+        "id": "staggered-salvo",
+        "name": "Staggered Salvo",
+        "evolution": "Tidal Squadron"
+      },
+      {
+        "id": "pressure-lance",
+        "name": "Pressure Lance",
+        "evolution": "Supercavitating Lance"
+      },
+      {
+        "id": "depth-warhead",
+        "name": "Depth Warhead",
+        "evolution": "Abyssal Payload"
+      },
+      {
+        "id": "crosscurrent-split",
+        "name": "Crosscurrent Split",
+        "evolution": "Fourfin Crossfire"
+      }
+    ],
+    "origin": "Precise Jet once etched the entire shift roster on the head of a rivet. The foreman kept the rivet and gave it a place at the cutting table.",
+    "mining": "Cuts a narrow path around a $CORE inclusion while leaving the surrounding stone intact.",
+    "tactic": "Line up the opening before committing to it."
+  },
+  {
+    "id": "serene-flow",
+    "metadataId": "aqua-5",
+    "kind": "aqua",
+    "number": 5,
+    "name": "Serene Flow",
+    "archiveName": "Flujo Sereno",
+    "rarity": "Common",
+    "miningPower": 90,
+    "starter": "tidal-orb",
+    "skills": [
+      {
+        "id": "tidal-orb",
+        "name": "Tidal Orb",
+        "evolution": "Serene Storm Orb"
+      },
+      {
+        "id": "flow-dash",
+        "name": "Flow Dash",
+        "evolution": "Ionic Current Trail"
+      },
+      {
+        "id": "serene-barrier",
+        "name": "Serene Barrier",
+        "evolution": "Resonance Dome"
+      },
+      {
+        "id": "ripple-field",
+        "name": "Ripple Field",
+        "evolution": "Circuit Tide"
+      },
+      {
+        "id": "hydro-nova",
+        "name": "Hydro Nova",
+        "evolution": "Serene Core Tempest"
+      }
+    ],
+    "origin": "During the reservoir panic, Serene Flow stayed behind to right one overturned lantern. By its light the rest of the Aqua found their way back.",
+    "mining": "Lets heavy impurities settle before guiding the cleaner $CORE-bearing flow into a basin.",
+    "tactic": "Give ground when a pack surges; answer on a lane you can still leave."
+  },
+  {
+    "id": "dew-drop",
+    "metadataId": "aqua-6",
+    "kind": "aqua",
+    "number": 6,
+    "name": "Dew Drop",
+    "archiveName": "Gota de Rocío",
+    "rarity": "Common",
+    "miningPower": 100,
+    "starter": "gotas",
+    "skills": [
+      {
+        "id": "gotas",
+        "name": "Voltage Drops",
+        "evolution": "Storm Tears"
+      },
+      {
+        "id": "cadena",
+        "name": "Chain Lightning",
+        "evolution": "Prismatic Tempest"
+      },
+      {
+        "id": "satelites",
+        "name": "Ionic Satellites",
+        "evolution": "Celestial Orbits"
+      },
+      {
+        "id": "pulso",
+        "name": "Core Pulse",
+        "evolution": "Core Supernova"
+      },
+      {
+        "id": "taladro",
+        "name": "Plasma Drill",
+        "evolution": "Plasma Lance"
+      }
+    ],
+    "origin": "This Dew Drop still carries a bead of water from the first cold night in the forge. It refuses to trade the bead for anything that shines brighter.",
+    "mining": "Collects condensation from cold rock and follows the runoff to shallow $CORE traces.",
+    "tactic": "Keep room between you and the pack to make the most of ranged pressure."
+  },
+  {
+    "id": "tsunami-current",
+    "metadataId": "aqua-7",
+    "kind": "aqua",
+    "number": 7,
+    "name": "Tsunami Current",
+    "archiveName": "Corriente de Tsunami",
+    "rarity": "Epic",
+    "miningPower": 500,
+    "starter": "crest-surge",
+    "skills": [
+      {
+        "id": "crest-surge",
+        "name": "Crest Surge",
+        "evolution": "Oceanfront Crown"
+      },
+      {
+        "id": "shore-break",
+        "name": "Shore Break",
+        "evolution": "Continental Breaker"
+      },
+      {
+        "id": "undertow-rail",
+        "name": "Undertow Rail",
+        "evolution": "Abyssal Return"
+      },
+      {
+        "id": "cross-sea",
+        "name": "Cross Sea",
+        "evolution": "Confluence of Giants"
+      },
+      {
+        "id": "king-tide",
+        "name": "King Tide",
+        "evolution": "Sovereign Tsunami"
+      }
+    ],
+    "origin": "The spillway bell had never rung twice in the same breath until Tsunami Current came through it. The survivors still call that day the Double Tide.",
+    "mining": "Moves flooded gravel in one broad surge to expose buried $CORE pockets.",
+    "tactic": "Save a clear escape line before meeting a dense wave."
+  },
+  {
+    "id": "agile-cub",
+    "metadataId": "beast-1",
+    "kind": "beast",
+    "number": 1,
+    "name": "Agile Cub",
+    "archiveName": "Cachorro Ágil",
+    "rarity": "Common",
+    "miningPower": 50,
+    "starter": "phase-skip",
+    "skills": [
+      {
+        "id": "phase-skip",
+        "name": "Phase Skip",
+        "evolution": "Ghostlane Lance"
+      },
+      {
+        "id": "corner-tag",
+        "name": "Corner Tag",
+        "evolution": "Switchback Verdict"
+      },
+      {
+        "id": "brake-spark",
+        "name": "Brake Spark",
+        "evolution": "Emergency Dynamo"
+      },
+      {
+        "id": "offset-lenses",
+        "name": "Offset Lenses",
+        "evolution": "Prismatic Split"
+      },
+      {
+        "id": "near-miss-coil",
+        "name": "Near-Miss Coil",
+        "evolution": "Perfect Getaway"
+      }
+    ],
+    "origin": "Agile Cub flunked its first tracking exam by finishing on the wrong side of a locked gate. The examiner never did find the key.",
+    "mining": "Hops between unstable ledges to recover deposits a heavier Petit would shake loose.",
+    "tactic": "Keep moving and save an exit before weaving into a pack."
+  },
+  {
+    "id": "tenacious-tracker",
+    "metadataId": "beast-2",
+    "kind": "beast",
+    "number": 2,
+    "name": "Tenacious Tracker",
+    "archiveName": "Rastreador Tenaz",
+    "rarity": "Common",
+    "miningPower": 60,
+    "starter": "voltage-claw",
+    "skills": [
+      {
+        "id": "voltage-claw",
+        "name": "Voltage Claw",
+        "evolution": "Predator Claws"
+      },
+      {
+        "id": "tracking-fang",
+        "name": "Tracking Fang",
+        "evolution": "Hunting Fang"
+      },
+      {
+        "id": "interference-roar",
+        "name": "Interference Roar",
+        "evolution": "Storm Roar"
+      },
+      {
+        "id": "hunting-tracks",
+        "name": "Hunting Tracks",
+        "evolution": "Hunter's Trail"
+      },
+      {
+        "id": "pack-echo",
+        "name": "Pack Echo",
+        "evolution": "Core Pack"
+      }
+    ],
+    "origin": "Asked to follow a lost crew, Tenacious Tracker brought back the crew, their lantern, and the boot they had given up looking for three days earlier.",
+    "mining": "Reads old claw marks and scent trails to relocate sampled $CORE seams after cave-ins.",
+    "tactic": "Face the nearest opening before closing in for a claw strike."
+  },
+  {
+    "id": "young-hunter",
+    "metadataId": "beast-3",
+    "kind": "beast",
+    "number": 3,
+    "name": "Young Hunter",
+    "archiveName": "Cazador Joven",
+    "rarity": "Common",
+    "miningPower": 70,
+    "starter": "spark-tag",
+    "skills": [
+      {
+        "id": "spark-tag",
+        "name": "Spark Tag",
+        "evolution": "Hunter Sigil"
+      },
+      {
+        "id": "trail-ambush",
+        "name": "Trail Ambush",
+        "evolution": "Aftertrail Trap"
+      },
+      {
+        "id": "crosswire-hunt",
+        "name": "Crosswire Hunt",
+        "evolution": "Thunder Junction"
+      },
+      {
+        "id": "outward-corona",
+        "name": "Outward Corona",
+        "evolution": "Golden Horizon"
+      },
+      {
+        "id": "prey-discharge",
+        "name": "Prey Discharge",
+        "evolution": "Crowned Hunt"
+      }
+    ],
+    "origin": "Young Hunter put a bright mark on a Scammer so an older miner could find it. By shift change the older miner was following the marks without being asked.",
+    "mining": "Tags promising fragments during a fast survey so the extraction crew can return to them.",
+    "tactic": "Keep sight of the target you open on rather than drifting into the nearest crowd."
+  },
+  {
+    "id": "impatient-claw",
+    "metadataId": "beast-4",
+    "kind": "beast",
+    "number": 4,
+    "name": "Impatient Claw",
+    "archiveName": "Garra Impaciente",
+    "rarity": "Common",
+    "miningPower": 80,
+    "starter": "rush-cutter",
+    "skills": [
+      {
+        "id": "rush-cutter",
+        "name": "Rush Cutter",
+        "evolution": "Relentless Edge"
+      },
+      {
+        "id": "deadline-talon",
+        "name": "Deadline Talon",
+        "evolution": "Zero-Hour Talons"
+      },
+      {
+        "id": "rush-hour",
+        "name": "Rush Hour",
+        "evolution": "Overdrive Front"
+      },
+      {
+        "id": "queue-breaker",
+        "name": "Queue Breaker",
+        "evolution": "Backline Verdict"
+      },
+      {
+        "id": "unspent-swipe",
+        "name": "Unspent Swipe",
+        "evolution": "Inherited Impulse"
+      }
+    ],
+    "origin": "Garra used to claw the forge hatch while the lock was still turning. The smiths stopped scolding when those same marks warned them the frame had begun to buckle.",
+    "mining": "Works loose plates off exposed $CORE seams in short, decisive passes.",
+    "tactic": "Wait for a gap instead of rushing straight through the thickest part of a pack."
+  },
+  {
+    "id": "fierce-hatchling",
+    "metadataId": "beast-5",
+    "kind": "beast",
+    "number": 5,
+    "name": "Fierce Hatchling",
+    "archiveName": "Cría Feroz",
+    "rarity": "Common",
+    "miningPower": 90,
+    "starter": "breach-fang",
+    "skills": [
+      {
+        "id": "breach-fang",
+        "name": "Breach Fang",
+        "evolution": "Splinterjaw"
+      },
+      {
+        "id": "rattle-roar",
+        "name": "Rattle Roar",
+        "evolution": "Thunder Rattle"
+      },
+      {
+        "id": "fault-clamp",
+        "name": "Fault Clamp",
+        "evolution": "Convergent Crush"
+      },
+      {
+        "id": "grudge-furnace",
+        "name": "Grudge Furnace",
+        "evolution": "Defiant Furnace"
+      },
+      {
+        "id": "twin-howl",
+        "name": "Twin Howl",
+        "evolution": "Resonant Cataclysm"
+      }
+    ],
+    "origin": "Fierce Hatchling bit a practice gate before the quartermaster could finish the safety lecture. It now waits one whole beat; the quartermaster counts it as progress.",
+    "mining": "Breaks brittle caps that hide shallow $CORE pockets, leaving deeper supports alone.",
+    "tactic": "Pick an isolated edge to pressure instead of charging the center."
+  },
+  {
+    "id": "bold-explorer",
+    "metadataId": "beast-6",
+    "kind": "beast",
+    "number": 6,
+    "name": "Bold Explorer",
+    "archiveName": "Explorador Audaz",
+    "rarity": "Common",
+    "miningPower": 100,
+    "starter": "dogleg-spark",
+    "skills": [
+      {
+        "id": "dogleg-spark",
+        "name": "Dogleg Spark",
+        "evolution": "Labyrinth Survey"
+      },
+      {
+        "id": "landmark-beacon",
+        "name": "Landmark Beacon",
+        "evolution": "Frontier Outpost"
+      },
+      {
+        "id": "contour-seal",
+        "name": "Contour Seal",
+        "evolution": "Atlas Border"
+      },
+      {
+        "id": "camp-recall",
+        "name": "Camp Recall",
+        "evolution": "Homeward Claim"
+      },
+      {
+        "id": "compass-challenge",
+        "name": "Compass Challenge",
+        "evolution": "Four Corners"
+      }
+    ],
+    "origin": "Bold Explorer scratched an arrow into every corner of an uncharted drift. Read backwards, the arrows led the rescue party straight to the missing crew.",
+    "mining": "Samples side passages other crews skip and records the safe route to each $CORE trace.",
+    "tactic": "Use bends and open space to keep an approach from closing behind you."
+  },
+  {
+    "id": "alpha-cub",
+    "metadataId": "beast-7",
+    "kind": "beast",
+    "number": 7,
+    "name": "Alpha Cub",
+    "archiveName": "Cachorro Alfa",
+    "rarity": "Epic",
+    "miningPower": 500,
+    "starter": "tempo-jab",
+    "skills": [
+      {
+        "id": "tempo-jab",
+        "name": "Tempo Jab",
+        "evolution": "Syncopated Drive"
+      },
+      {
+        "id": "crest-pendulum",
+        "name": "Crest Pendulum",
+        "evolution": "Royal Pendulum"
+      },
+      {
+        "id": "duel-oath",
+        "name": "Duel Oath",
+        "evolution": "Unbroken Pact"
+      },
+      {
+        "id": "golden-read",
+        "name": "Golden Read",
+        "evolution": "Kingsight Answer"
+      },
+      {
+        "id": "cadence-finale",
+        "name": "Cadence Finale",
+        "evolution": "Alpha Coronation"
+      }
+    ],
+    "origin": "Alpha Cub knew nothing about command until a bad shift left it leading by accident. Its answer was to count the lamps aloud until every miner was home.",
+    "mining": "Calls the rhythm for coordinated $CORE digs so separate crews do not undermine the same support.",
+    "tactic": "Fight on your own rhythm; do not let a rushing Scammer choose it for you."
+  },
+  {
+    "id": "swift-wing",
+    "metadataId": "bird-1",
+    "kind": "bird",
+    "number": 1,
+    "name": "Swift Wing",
+    "archiveName": "Ala Veloz",
+    "rarity": "Common",
+    "miningPower": 50,
+    "starter": "silent-quill",
+    "skills": [
+      {
+        "id": "silent-quill",
+        "name": "Silent Quill",
+        "evolution": "Hush Needle"
+      },
+      {
+        "id": "owls-gaze",
+        "name": "Owl’s Gaze",
+        "evolution": "Unblinking Vigil"
+      },
+      {
+        "id": "dusk-swoop",
+        "name": "Dusk Swoop",
+        "evolution": "Velvet Pincer"
+      },
+      {
+        "id": "listening-wake",
+        "name": "Listening Wake",
+        "evolution": "Night Listener"
+      },
+      {
+        "id": "perch-ambush",
+        "name": "Perch Ambush",
+        "evolution": "Patient Talons"
+      }
+    ],
+    "origin": "Swift Wing once carried a broken radio down the shaft rather than leave the crew with silence. Nobody needed the radio after it learned the route by heart.",
+    "mining": "Checks upper vents for $CORE dust and flies a fresh sample back to the lower crew.",
+    "tactic": "Create a clean firing lane and move before a pack closes it."
+  },
+  {
+    "id": "rising-current",
+    "metadataId": "bird-2",
+    "kind": "bird",
+    "number": 2,
+    "name": "Rising Current",
+    "archiveName": "Corriente Ascendente",
+    "rarity": "Common",
+    "miningPower": 60,
+    "starter": "fledgling-flutter",
+    "skills": [
+      {
+        "id": "fledgling-flutter",
+        "name": "Fledgling Flutter",
+        "evolution": "Confident Wingbeats"
+      },
+      {
+        "id": "first-updraft",
+        "name": "First Updraft",
+        "evolution": "Soaring Crescent"
+      },
+      {
+        "id": "perch-hop",
+        "name": "Perch Hop",
+        "evolution": "Branchbound Trio"
+      },
+      {
+        "id": "practice-glide",
+        "name": "Practice Glide",
+        "evolution": "Surewing Return"
+      },
+      {
+        "id": "brave-chirp",
+        "name": "Brave Chirp",
+        "evolution": "Fledgling Rally"
+      }
+    ],
+    "origin": "Rising Current learned to fly over a forge that never cooled. It can tell when a shaft has gone quiet just by the way the air stops lifting its wings.",
+    "mining": "Rides thermal lift to scout high $CORE seams before the climbing rigs go in.",
+    "tactic": "Circle open ground so you can change direction without being boxed in."
+  },
+  {
+    "id": "light-feather",
+    "metadataId": "bird-3",
+    "kind": "bird",
+    "number": 3,
+    "name": "Light Feather",
+    "archiveName": "Pluma Ligera",
+    "rarity": "Common",
+    "miningPower": 70,
+    "starter": "feather-zip",
+    "skills": [
+      {
+        "id": "feather-zip",
+        "name": "Feather Zip",
+        "evolution": "Jet Quill"
+      },
+      {
+        "id": "wing-caliper",
+        "name": "Wing Caliper",
+        "evolution": "Horizon Scissors"
+      },
+      {
+        "id": "draft-pocket",
+        "name": "Draft Pocket",
+        "evolution": "Rose Airship"
+      },
+      {
+        "id": "plume-fold",
+        "name": "Plume Fold",
+        "evolution": "Unfurled Wings"
+      },
+      {
+        "id": "slipstream-stitch",
+        "name": "Slipstream Stitch",
+        "evolution": "Sky Seam"
+      }
+    ],
+    "origin": "Light Feather set its first collection flag on a ledge too fragile to hold a flagpole. It left a feather instead; the crew still uses the mark.",
+    "mining": "Checks fragile crust around fine $CORE deposits without collapsing it.",
+    "tactic": "Keep a spare path open before making a fast pass across a pack."
+  },
+  {
+    "id": "precise-peck",
+    "metadataId": "bird-4",
+    "kind": "bird",
+    "number": 4,
+    "name": "Precise Peck",
+    "archiveName": "Picotazo Preciso",
+    "rarity": "Common",
+    "miningPower": 80,
+    "starter": "pinpoint-peck",
+    "skills": [
+      {
+        "id": "pinpoint-peck",
+        "name": "Pinpoint Peck",
+        "evolution": "Needle Beak"
+      },
+      {
+        "id": "hooked-flight",
+        "name": "Hooked Flight",
+        "evolution": "Crescent Swift"
+      },
+      {
+        "id": "slalom-quill",
+        "name": "Slalom Quill",
+        "evolution": "Rose Zigzag"
+      },
+      {
+        "id": "dotting-peck",
+        "name": "Dotting Peck",
+        "evolution": "Five-Point Peck"
+      },
+      {
+        "id": "counterbeat-peck",
+        "name": "Counterbeat Peck",
+        "evolution": "Swift Reprisal"
+      }
+    ],
+    "origin": "Precise Peck learned its letters by tapping them into a stubborn seam. Its first long word was the name of the miner who taught it to read.",
+    "mining": "Taps each facet separately to free intact $CORE crystals from tight sockets.",
+    "tactic": "Pick a clear target instead of wasting the opening on the whole group."
+  },
+  {
+    "id": "small-raptor",
+    "metadataId": "bird-5",
+    "kind": "bird",
+    "number": 5,
+    "name": "Small Raptor",
+    "archiveName": "Pequeño Raptor",
+    "rarity": "Common",
+    "miningPower": 90,
+    "starter": "neon-quills",
+    "skills": [
+      {
+        "id": "neon-quills",
+        "name": "Neon Quills",
+        "evolution": "Aurora Pinions"
+      },
+      {
+        "id": "talon-circuit",
+        "name": "Talon Circuit",
+        "evolution": "Raptor Crosscut"
+      },
+      {
+        "id": "raptor-cry",
+        "name": "Raptor Cry",
+        "evolution": "Sovereign Cry"
+      },
+      {
+        "id": "plume-aegis",
+        "name": "Plume Aegis",
+        "evolution": "Crown of Plumes"
+      },
+      {
+        "id": "skybreak",
+        "name": "Skybreak",
+        "evolution": "Comet Raptor"
+      }
+    ],
+    "origin": "Small Raptor painted its quills bright after mistaking another patrol's lantern for its own. The bright trail has guided lost miners ever since.",
+    "mining": "Marks a ridge with visible quills so the $CORE crew can find the safest return path.",
+    "tactic": "Work from the edge of a wave where there is space for the next pass."
+  },
+  {
+    "id": "lookout-chick",
+    "metadataId": "bird-6",
+    "kind": "bird",
+    "number": 6,
+    "name": "Lookout Chick",
+    "archiveName": "Polluelo Vigía",
+    "rarity": "Common",
+    "miningPower": 100,
+    "starter": "iris-gates",
+    "skills": [
+      {
+        "id": "iris-gates",
+        "name": "Iris Gates",
+        "evolution": "Fourfold Aperture"
+      },
+      {
+        "id": "condenser-lens",
+        "name": "Condenser Lens",
+        "evolution": "Singularity Lens"
+      },
+      {
+        "id": "watchlight",
+        "name": "Watchlight",
+        "evolution": "Panoptic Core"
+      },
+      {
+        "id": "core-bridge",
+        "name": "Core Bridge",
+        "evolution": "Conduction Link"
+      },
+      {
+        "id": "orbital-lock",
+        "name": "Orbital Lock",
+        "evolution": "Nucleus Convergence"
+      }
+    ],
+    "origin": "Lookout Chick was given a lookout perch to keep it out of trouble. It moved the perch three times before the rest understood it was tracking danger.",
+    "mining": "Watches the access gates and flags changes in dust flow near active $CORE cuts.",
+    "tactic": "Check where the next wave can enter before dealing with the current one."
+  },
+  {
+    "id": "sonic-sparrow",
+    "metadataId": "bird-7",
+    "kind": "bird",
+    "number": 7,
+    "name": "Sonic Sparrow",
+    "archiveName": "Gorrión Sónico",
+    "rarity": "Epic",
+    "miningPower": 500,
+    "starter": "vinyl-shuttle",
+    "skills": [
+      {
+        "id": "vinyl-shuttle",
+        "name": "Vinyl Shuttle",
+        "evolution": "Pink Turntable"
+      },
+      {
+        "id": "shuffle-score",
+        "name": "Shuffle Score",
+        "evolution": "Disco Runway"
+      },
+      {
+        "id": "resonance-chord",
+        "name": "Resonance Chord",
+        "evolution": "Prismatic Quartet"
+      },
+      {
+        "id": "rest-measure",
+        "name": "Rest Measure",
+        "evolution": "Three-Bar Crescendo"
+      },
+      {
+        "id": "encore-replay",
+        "name": "Encore Replay",
+        "evolution": "Sonic Ovation"
+      }
+    ],
+    "origin": "Sonic Sparrow cut a record from a broken siren disk. It played the same skipping note until the crew realized the skip marked a hollow chamber.",
+    "mining": "Listens for shifts in pitch that reveal voids and $CORE cavities behind the wall.",
+    "tactic": "Use a lane with room to follow the shuttle instead of chasing it into danger."
+  },
+  {
+    "id": "worker-dron",
+    "metadataId": "bug-1",
+    "kind": "bug",
+    "number": 1,
+    "name": "Worker Dron",
+    "archiveName": "Zángano Obrero",
+    "rarity": "Common",
+    "miningPower": 50,
+    "starter": "shift-hammer",
+    "skills": [
+      {
+        "id": "shift-hammer",
+        "name": "Shift Hammer",
+        "evolution": "Overtime Forge"
+      },
+      {
+        "id": "mandible-vise",
+        "name": "Mandible Vise",
+        "evolution": "Titan Jaw Clamp"
+      },
+      {
+        "id": "ballast-roll",
+        "name": "Ballast Roll",
+        "evolution": "Foundry Freight"
+      },
+      {
+        "id": "rivet-grid",
+        "name": "Rivet Grid",
+        "evolution": "Colony Scaffold"
+      },
+      {
+        "id": "load-proof",
+        "name": "Load Proof",
+        "evolution": "Unbreakable Shift"
+      }
+    ],
+    "origin": "Worker Dron has never asked who left the old shift hammer at its station. It has added one notch to the handle for every crew it has sent home safe.",
+    "mining": "Loosens $CORE ore in measured bursts, listening for any change in the support rhythm.",
+    "tactic": "Let the hammer opening come to you rather than getting surrounded for it."
+  },
+  {
+    "id": "scout-ant",
+    "metadataId": "bug-2",
+    "kind": "bug",
+    "number": 2,
+    "name": "Scout Ant",
+    "archiveName": "Hormiga Exploradora",
+    "rarity": "Common",
+    "miningPower": 60,
+    "starter": "pincer-route",
+    "skills": [
+      {
+        "id": "pincer-route",
+        "name": "Pincer Route",
+        "evolution": "Trident Route"
+      },
+      {
+        "id": "pheromone-census",
+        "name": "Pheromone Census",
+        "evolution": "Colony Consensus"
+      },
+      {
+        "id": "scent-spool",
+        "name": "Scent Spool",
+        "evolution": "Amber Helix"
+      },
+      {
+        "id": "tunnel-recall",
+        "name": "Tunnel Recall",
+        "evolution": "Hive Resonator"
+      },
+      {
+        "id": "colony-muster",
+        "name": "Colony Muster",
+        "evolution": "Legion Mandate"
+      }
+    ],
+    "origin": "Scout Ant marks every route twice: once for the crew going in and once for the crew that might have to run out.",
+    "mining": "Scouts a chain of small $CORE deposits and flags the safest haul route between them.",
+    "tactic": "Choose the next junction before a Scammer cuts off the current one."
+  },
+  {
+    "id": "efficient-pupa",
+    "metadataId": "bug-3",
+    "kind": "bug",
+    "number": 3,
+    "name": "Efficient Pupa",
+    "archiveName": "Pupa Eficiente",
+    "rarity": "Common",
+    "miningPower": 70,
+    "starter": "zipper-seam",
+    "skills": [
+      {
+        "id": "zipper-seam",
+        "name": "Zipper Seam",
+        "evolution": "Crossweave Suture"
+      },
+      {
+        "id": "chrysalis-press",
+        "name": "Chrysalis Press",
+        "evolution": "Titan Chrysalis"
+      },
+      {
+        "id": "diapause-cell",
+        "name": "Diapause Cell",
+        "evolution": "Perfect Incubation"
+      },
+      {
+        "id": "exuvial-ratchet",
+        "name": "Exuvial Ratchet",
+        "evolution": "Amber Escapement"
+      },
+      {
+        "id": "emergence-fan",
+        "name": "Emergence Fan",
+        "evolution": "Imago Unfurling"
+      }
+    ],
+    "origin": "Efficient Pupa remembers the seam in its own shell. Now every other seam in the cavern looks like a lock it was born knowing how to open.",
+    "mining": "Peels layered rock apart along natural seams rather than wasting a strike on solid stone.",
+    "tactic": "Keep the pack on one approach so you have a clean line to work."
+  },
+  {
+    "id": "silent-buzz",
+    "metadataId": "bug-4",
+    "kind": "bug",
+    "number": 4,
+    "name": "Silent Buzz",
+    "archiveName": "Zumbido Silencioso",
+    "rarity": "Common",
+    "miningPower": 80,
+    "starter": "haltere-beat",
+    "skills": [
+      {
+        "id": "haltere-beat",
+        "name": "Haltere Beat",
+        "evolution": "Gyroscopic Silence"
+      },
+      {
+        "id": "facet-scan",
+        "name": "Facet Scan",
+        "evolution": "Thousand-Eye Sweep"
+      },
+      {
+        "id": "hover-shears",
+        "name": "Hover Shears",
+        "evolution": "Glasswing Scissors"
+      },
+      {
+        "id": "draft-beads",
+        "name": "Draft Beads",
+        "evolution": "Laminar Cascade"
+      },
+      {
+        "id": "wake-loom",
+        "name": "Wake Loom",
+        "evolution": "Airfoil Tapestry"
+      }
+    ],
+    "origin": "In the ventilation silence, Silent Buzz heard a Scammer copying the shift whistle. It warned the crew by tapping twice instead of whistling back.",
+    "mining": "Uses tiny vibrations to sort loose $CORE flakes without waking an unstable bed.",
+    "tactic": "Avoid getting pinned against the wall; leave a little room to correct course."
+  },
+  {
+    "id": "resilient-beetle",
+    "metadataId": "bug-5",
+    "kind": "bug",
+    "number": 5,
+    "name": "Resilient Beetle",
+    "archiveName": "Escarabajo Resiliente",
+    "rarity": "Common",
+    "miningPower": 90,
+    "starter": "arc-mandibles",
+    "skills": [
+      {
+        "id": "arc-mandibles",
+        "name": "Arc Mandibles",
+        "evolution": "Thunderjaw"
+      },
+      {
+        "id": "ricochet-elytron",
+        "name": "Ricochet Elytron",
+        "evolution": "Prismatic Carapace"
+      },
+      {
+        "id": "chitin-aegis",
+        "name": "Chitin Aegis",
+        "evolution": "Carapace Overdrive"
+      },
+      {
+        "id": "static-brood",
+        "name": "Static Brood",
+        "evolution": "Storm Brood"
+      },
+      {
+        "id": "burrow-capacitor",
+        "name": "Burrow Capacitor",
+        "evolution": "Seismic Hive"
+      }
+    ],
+    "origin": "Resilient Beetle still wears a dent from holding a tunnel hatch open. It polishes around the dent, never over it.",
+    "mining": "Braces loose shelves long enough for the crew to lift stubborn $CORE chunks.",
+    "tactic": "Turn the pack into smaller groups before closing for a mandible hit."
+  },
+  {
+    "id": "protected-larva",
+    "metadataId": "bug-6",
+    "kind": "bug",
+    "number": 6,
+    "name": "Protected Larva",
+    "archiveName": "Larva Protegida",
+    "rarity": "Common",
+    "miningPower": 100,
+    "starter": "mandible-mill",
+    "skills": [
+      {
+        "id": "mandible-mill",
+        "name": "Mandible Mill",
+        "evolution": "Adamant Grinder"
+      },
+      {
+        "id": "peristaltic-march",
+        "name": "Peristaltic March",
+        "evolution": "Titan Segment Train"
+      },
+      {
+        "id": "proleg-bastion",
+        "name": "Proleg Bastion",
+        "evolution": "Rooted Instar"
+      },
+      {
+        "id": "spiracle-sieve",
+        "name": "Spiracle Sieve",
+        "evolution": "Tracheal Prism"
+      },
+      {
+        "id": "tail-cradle",
+        "name": "Tail Cradle",
+        "evolution": "Guardian Tailhook"
+      }
+    ],
+    "origin": "Protected Larva learned to mill stone inside an empty tool box. The crew kept finding the box cleaner every morning until it finally opened.",
+    "mining": "Grinds ore in stages under its shell, retaining the useful grit for sorting.",
+    "tactic": "Fight where you can step back and reset instead of standing inside a rush."
+  },
+  {
+    "id": "queen-dron",
+    "metadataId": "bug-7",
+    "kind": "bug",
+    "number": 7,
+    "name": "Queen Dron",
+    "archiveName": "Zángano Reina",
+    "rarity": "Epic",
+    "miningPower": 500,
+    "starter": "regal-loop",
+    "skills": [
+      {
+        "id": "regal-loop",
+        "name": "Regal Loop",
+        "evolution": "Imperial Lemniscate"
+      },
+      {
+        "id": "brood-ferry",
+        "name": "Brood Ferry",
+        "evolution": "Matriarch Armada"
+      },
+      {
+        "id": "pheromone-quorum",
+        "name": "Pheromone Quorum",
+        "evolution": "Sovereign Consensus"
+      },
+      {
+        "id": "royal-comb",
+        "name": "Royal Comb",
+        "evolution": "Cathedral Hive"
+      },
+      {
+        "id": "swarm-weave",
+        "name": "Swarm Weave",
+        "evolution": "Empress Silknet"
+      }
+    ],
+    "origin": "Queen Dron never inherited a throne. Its first subjects were workers who stayed after the shift because it remembered all their routes.",
+    "mining": "Organizes returning carriers into a closed circuit so no $CORE load is left at a wrong junction.",
+    "tactic": "Keep the fight moving on a loop rather than following one Scammer down a dead end."
+  },
+  {
+    "id": "sun-ray",
+    "metadataId": "dawn-1",
+    "kind": "dawn",
+    "number": 1,
+    "name": "Sun Ray",
+    "archiveName": "Rayo Del Sol",
+    "rarity": "Common",
+    "miningPower": 50,
+    "starter": "votive-chime",
+    "skills": [
+      {
+        "id": "votive-chime",
+        "name": "Votive Chime",
+        "evolution": "Jubilee Peal"
+      },
+      {
+        "id": "pinion-harp",
+        "name": "Pinion Harp",
+        "evolution": "Glissando Wings"
+      },
+      {
+        "id": "keepsake-locket",
+        "name": "Keepsake Locket",
+        "evolution": "Twinheart Reliquary"
+      },
+      {
+        "id": "cradle-scales",
+        "name": "Cradle Scales",
+        "evolution": "Equinox Cradles"
+      },
+      {
+        "id": "rewind-carillon",
+        "name": "Rewind Carillon",
+        "evolution": "Choir of Remembrance"
+      }
+    ],
+    "origin": "Sun Ray rang a cracked lantern to call the crew before anyone could afford a bell. Its light still flickers to that uneven chime.",
+    "mining": "Angles dawnlight across rough walls until fine $CORE edges catch and hold the beam.",
+    "tactic": "Use the chime as a cue to check the nearest lane before committing."
+  },
+  {
+    "id": "dawn-watcher",
+    "metadataId": "dawn-2",
+    "kind": "dawn",
+    "number": 2,
+    "name": "Dawn Watcher",
+    "archiveName": "Vigía del Alba",
+    "rarity": "Common",
+    "miningPower": 60,
+    "starter": "facet-reader",
+    "skills": [
+      {
+        "id": "facet-reader",
+        "name": "Facet Reader",
+        "evolution": "Prismatic Assay"
+      },
+      {
+        "id": "rune-trace",
+        "name": "Rune Trace",
+        "evolution": "Closed Circuit Sigil"
+      },
+      {
+        "id": "fossil-cache",
+        "name": "Fossil Cache",
+        "evolution": "Amber Archive"
+      },
+      {
+        "id": "pocket-survey",
+        "name": "Pocket Survey",
+        "evolution": "Fractal Excavation"
+      },
+      {
+        "id": "aurum-familiar",
+        "name": "Aurum Familiar",
+        "evolution": "Gilded Burrower"
+      }
+    ],
+    "origin": "Dawn Watcher sits through the last hour of darkness even when the gate crew is asleep. A single wrong reflection is enough to bring it off the perch.",
+    "mining": "Reads changes in reflected light to identify the clean face of a $CORE crystal.",
+    "tactic": "Read the approach first; a clear lane is worth more than chasing a distant target."
+  },
+  {
+    "id": "pure-light",
+    "metadataId": "dawn-3",
+    "kind": "dawn",
+    "number": 3,
+    "name": "Pure Light",
+    "archiveName": "Luz Pura",
+    "rarity": "Common",
+    "miningPower": 70,
+    "starter": "first-hello",
+    "skills": [
+      {
+        "id": "first-hello",
+        "name": "First Hello",
+        "evolution": "Welcome Circle"
+      },
+      {
+        "id": "wish-bubbles",
+        "name": "Wish Bubbles",
+        "evolution": "Double Wish"
+      },
+      {
+        "id": "home-promise",
+        "name": "Home Promise",
+        "evolution": "Kept Promise"
+      },
+      {
+        "id": "peekaboo",
+        "name": "Peekaboo",
+        "evolution": "See You Soon"
+      },
+      {
+        "id": "fair-share",
+        "name": "Fair Share",
+        "evolution": "Seconds for Everyone"
+      }
+    ],
+    "origin": "Pure Light's first lantern was too dim to work by. It took the lantern everywhere anyway, because other miners could see it coming.",
+    "mining": "Uses even light to separate true $CORE reflections from surface glare.",
+    "tactic": "Keep a steady lane; do not cross narrow ground just to land the first strike."
+  },
+  {
+    "id": "precise-flash",
+    "metadataId": "dawn-4",
+    "kind": "dawn",
+    "number": 4,
+    "name": "Precise Flash",
+    "archiveName": "Destello Preciso",
+    "rarity": "Common",
+    "miningPower": 80,
+    "starter": "rangefinder-flash",
+    "skills": [
+      {
+        "id": "rangefinder-flash",
+        "name": "Rangefinder Flash",
+        "evolution": "Confocal Pair"
+      },
+      {
+        "id": "slit-scan",
+        "name": "Slit Scan",
+        "evolution": "Contact Sheet"
+      },
+      {
+        "id": "shadow-projector",
+        "name": "Shadow Projector",
+        "evolution": "Twin Projectors"
+      },
+      {
+        "id": "silver-negative",
+        "name": "Silver Negative",
+        "evolution": "Reversal Print"
+      },
+      {
+        "id": "rear-curtain",
+        "name": "Rear Curtain",
+        "evolution": "Impact Sync"
+      }
+    ],
+    "origin": "Precise Flash missed the forge bell only once. It struck the thin peg holding the bell, and the bell rang all the way down the shaft.",
+    "mining": "Measures the gap to fine $CORE seams without opening the rock around them.",
+    "tactic": "Check your spacing before firing; make the Scammers enter the lane you chose."
+  },
+  {
+    "id": "constant-clarity",
+    "metadataId": "dawn-5",
+    "kind": "dawn",
+    "number": 5,
+    "name": "Constant Clarity",
+    "archiveName": "Claridad Constante",
+    "rarity": "Common",
+    "miningPower": 90,
+    "starter": "rgb-latch",
+    "skills": [
+      {
+        "id": "rgb-latch",
+        "name": "RGB Latch",
+        "evolution": "White Register"
+      },
+      {
+        "id": "piezo-keys",
+        "name": "Piezo Keys",
+        "evolution": "Sustain Pedal"
+      },
+      {
+        "id": "xor-facet",
+        "name": "XOR Facet",
+        "evolution": "Carry Crystal"
+      },
+      {
+        "id": "crystal-modem",
+        "name": "Crystal Modem",
+        "evolution": "Parity Repair"
+      },
+      {
+        "id": "annealing-matrix",
+        "name": "Annealing Matrix",
+        "evolution": "Defect Memory"
+      }
+    ],
+    "origin": "Constant Clarity stayed with a failed lamp until it learned which color was missing. The crew used that lesson to find the route through a prism storm.",
+    "mining": "Checks the colors separately to spot $CORE trapped beneath reflective layers.",
+    "tactic": "Hold a readable lane rather than letting a crowd surround the light."
+  },
+  {
+    "id": "dawn-dew-drop",
+    "metadataId": "dawn-6",
+    "kind": "dawn",
+    "number": 6,
+    "name": "Dew Drop",
+    "archiveName": "Gota de Rocío",
+    "rarity": "Common",
+    "miningPower": 100,
+    "starter": "facet-peck",
+    "skills": [
+      {
+        "id": "facet-peck",
+        "name": "Facet Peck",
+        "evolution": "Cleavage Plane"
+      },
+      {
+        "id": "caliper-talons",
+        "name": "Caliper Talons",
+        "evolution": "Riveted Span"
+      },
+      {
+        "id": "pinion-balance",
+        "name": "Pinion Balance",
+        "evolution": "Counterweight Plumage"
+      },
+      {
+        "id": "raptor-parallax",
+        "name": "Raptor Parallax",
+        "evolution": "Stereoscopic Strike"
+      },
+      {
+        "id": "wire-aerie",
+        "name": "Wire Aerie",
+        "evolution": "Uncoiling Eyrie"
+      }
+    ],
+    "origin": "This Dew Drop hatches in the first lanternlight, not in the reservoir. The two Dew Drops recognize one another by the color of the rings they leave behind.",
+    "mining": "Looks for prismatic edges in morning condensate and marks the rock behind them.",
+    "tactic": "Take a clear angle for Facet Peck instead of being pulled into a crowded lane."
+  },
+  {
+    "id": "constant-clarity-epic",
+    "metadataId": "dawn-7",
+    "kind": "dawn",
+    "number": 7,
+    "name": "SUN Spark",
+    "archiveName": "Chispa del Sol",
+    "rarity": "Epic",
+    "miningPower": 500,
+    "starter": "limb-darkening",
+    "skills": [
+      {
+        "id": "limb-darkening",
+        "name": "Limb Darkening",
+        "evolution": "Limb Brightening"
+      },
+      {
+        "id": "solar-transit",
+        "name": "Solar Transit",
+        "evolution": "Diamond Ring"
+      },
+      {
+        "id": "sundial-step",
+        "name": "Sundial Step",
+        "evolution": "Solstice Dial"
+      },
+      {
+        "id": "photon-sail",
+        "name": "Photon Sail",
+        "evolution": "Returning Sail"
+      },
+      {
+        "id": "flare-reservoir",
+        "name": "Flare Reservoir",
+        "evolution": "Coronal Mass Ejection"
+      }
+    ],
+    "origin": "When the sun went out behind ash, SUN Spark arranged five solar gems by hand so the miners could still measure a horizon.",
+    "mining": "Aligns five light sources to find $CORE through layers that defeat a single beam.",
+    "tactic": "Stay on ground with a clear way out while the opening pattern develops."
+  },
+  {
+    "id": "night-whisper",
+    "metadataId": "dusk-1",
+    "kind": "dusk",
+    "number": 1,
+    "name": "Night Whisper",
+    "archiveName": "Susurro Nocturno",
+    "rarity": "Common",
+    "miningPower": 50,
+    "starter": "dread-stitch",
+    "skills": [
+      {
+        "id": "dread-stitch",
+        "name": "Dread Stitch",
+        "evolution": "Seam of the Abyss"
+      },
+      {
+        "id": "false-awakening",
+        "name": "False Awakening",
+        "evolution": "Endless False Dawn"
+      },
+      {
+        "id": "pressure-dream",
+        "name": "Pressure Dream",
+        "evolution": "Sleep Paralysis"
+      },
+      {
+        "id": "inverted-shadow",
+        "name": "Inverted Shadow",
+        "evolution": "Backwards Eclipse"
+      },
+      {
+        "id": "nightmare-loop",
+        "name": "Nightmare Loop",
+        "evolution": "Neverending Night"
+      }
+    ],
+    "origin": "Night Whisper borrowed the watchman's quiet to listen at a sealed wall. What came back was not an echo, but the count of the crew on the other side.",
+    "mining": "Listening in the dark reveals faint resonance patterns around hidden $CORE.",
+    "tactic": "Keep a route to the light rather than following a Scammer into a blind corner."
+  },
+  {
+    "id": "twilight-spy",
+    "metadataId": "dusk-2",
+    "kind": "dusk",
+    "number": 2,
+    "name": "Twilight Spy",
+    "archiveName": "Espía Crepuscular",
+    "rarity": "Common",
+    "miningPower": 60,
+    "starter": "sensor-shear",
+    "skills": [
+      {
+        "id": "sensor-shear",
+        "name": "Sensor Shear",
+        "evolution": "Blacklight Electrode Sweep"
+      },
+      {
+        "id": "static-crossing",
+        "name": "Static Crossing",
+        "evolution": "Crossphase Interference"
+      },
+      {
+        "id": "shadow-spoor",
+        "name": "Shadow Spoor",
+        "evolution": "Reverse Shadow Hunt"
+      },
+      {
+        "id": "conductive-bite",
+        "name": "Conductive Bite",
+        "evolution": "Voidfang Conductor"
+      },
+      {
+        "id": "blink-current",
+        "name": "Blink Current",
+        "evolution": "Umbral Flicker Circuit"
+      }
+    ],
+    "origin": "Twilight Spy crossed a Scammer outpost with a broken badge. Nobody noticed the badge, but the Spy noticed who checked it twice.",
+    "mining": "Maps blind angles around a deposit so the extraction crew can reach it without crossing unstable ground.",
+    "tactic": "Watch where the pressure is coming from and step around it instead of into it."
+  },
+  {
+    "id": "ephemeral-glow",
+    "metadataId": "dusk-3",
+    "kind": "dusk",
+    "number": 3,
+    "name": "Ephemeral Glow",
+    "archiveName": "Brillo Efímero",
+    "rarity": "Common",
+    "miningPower": 70,
+    "starter": "dusk-orbs",
+    "skills": [
+      {
+        "id": "dusk-orbs",
+        "name": "Dusk Orbs",
+        "evolution": "Twilight Constellation"
+      },
+      {
+        "id": "crescent-reap",
+        "name": "Crescent Reap",
+        "evolution": "Eclipse Reaper"
+      },
+      {
+        "id": "veil-guard",
+        "name": "Veil Guard",
+        "evolution": "Midnight Mantle"
+      },
+      {
+        "id": "afterglow-sigils",
+        "name": "Afterglow Sigils",
+        "evolution": "Astral Echoes"
+      },
+      {
+        "id": "dusk-supernova",
+        "name": "Dusk Supernova",
+        "evolution": "Eventide Singularity"
+      }
+    ],
+    "origin": "Ephemeral Glow used to be teased for going dark too quickly. Then its flashes became the only signals that survived a full lantern blackout.",
+    "mining": "Marks newly exposed $CORE with brief glimmers that do not overheat the seam.",
+    "tactic": "Make room to reposition between orb windows instead of chasing each flash."
+  },
+  {
+    "id": "shadow-dagger",
+    "metadataId": "dusk-4",
+    "kind": "dusk",
+    "number": 4,
+    "name": "Shadow Dagger",
+    "archiveName": "Daga de Sombra",
+    "rarity": "Common",
+    "miningPower": 80,
+    "starter": "dagger-tip",
+    "skills": [
+      {
+        "id": "dagger-tip",
+        "name": "Dagger Tip",
+        "evolution": "Abyssal Stiletto"
+      },
+      {
+        "id": "claw-cipher",
+        "name": "Claw Cipher",
+        "evolution": "Midnight Execution Rune"
+      },
+      {
+        "id": "shade-rend",
+        "name": "Shade Rend",
+        "evolution": "Wound of the Void"
+      },
+      {
+        "id": "silent-landing",
+        "name": "Silent Landing",
+        "evolution": "Soundless Predator"
+      },
+      {
+        "id": "umbra-ambush",
+        "name": "Umbra Ambush",
+        "evolution": "Patience of the Eclipse"
+      }
+    ],
+    "origin": "Shadow Dagger lost its tail to a collapsing door and still slipped through. Now the youngest Dusk learn the route from the marks it left on the floor.",
+    "mining": "Cuts along the shadow edge of a seam where the overburden is thinnest.",
+    "tactic": "Work a clear angle and avoid getting caught between two approaches."
+  },
+  {
+    "id": "constant-gloom",
+    "metadataId": "dusk-5",
+    "kind": "dusk",
+    "number": 5,
+    "name": "Constant Gloom",
+    "archiveName": "Penumbra Constante",
+    "rarity": "Common",
+    "miningPower": 90,
+    "starter": "returning-sigh",
+    "skills": [
+      {
+        "id": "returning-sigh",
+        "name": "Returning Sigh",
+        "evolution": "Last Breath of Dusk"
+      },
+      {
+        "id": "burden-weight",
+        "name": "Burden Weight",
+        "evolution": "Weight of Unspoken Sorrow"
+      },
+      {
+        "id": "closing-horizon",
+        "name": "Closing Horizon",
+        "evolution": "Last Horizon Convergence"
+      },
+      {
+        "id": "held-rain",
+        "name": "Held Rain",
+        "evolution": "Reservoir of Lost Tears"
+      },
+      {
+        "id": "mourning-release",
+        "name": "Mourning Release",
+        "evolution": "Unending Grief Unbound"
+      }
+    ],
+    "origin": "Constant Gloom made an entire rescue map in the soot left by a dead lamp. Nobody has asked it to brighten up since.",
+    "mining": "Uses steady shade to reveal the difference between ore glow and lantern glare.",
+    "tactic": "Plan for the return path before a Scammer pushes you into a corner."
+  },
+  {
+    "id": "dusk-hatchling",
+    "metadataId": "dusk-6",
+    "kind": "dusk",
+    "number": 6,
+    "name": "Dusk Hatchling",
+    "archiveName": "Cría del Ocaso",
+    "rarity": "Common",
+    "miningPower": 100,
+    "starter": "rift-needle",
+    "skills": [
+      {
+        "id": "rift-needle",
+        "name": "Rift Needle",
+        "evolution": "Horizon Piercer"
+      },
+      {
+        "id": "afterpath",
+        "name": "Afterpath",
+        "evolution": "Rewind Rake"
+      },
+      {
+        "id": "parallax-prism",
+        "name": "Parallax Prism",
+        "evolution": "Eventide Quadrant"
+      },
+      {
+        "id": "lowlight-verdict",
+        "name": "Lowlight Verdict",
+        "evolution": "Lastlight Sentence"
+      },
+      {
+        "id": "moonless-pact",
+        "name": "Moonless Pact",
+        "evolution": "Eclipse Covenant"
+      }
+    ],
+    "origin": "Dusk Hatchling hatched shoulder-first through a crack that should not have fit a claw. It still takes the small door even when the big one is open.",
+    "mining": "Tests narrow rifts for $CORE with a probe before the crew opens them wider.",
+    "tactic": "Use a narrow opening from a position with room to retreat."
+  },
+  {
+    "id": "staking-shadow",
+    "metadataId": "dusk-7",
+    "kind": "dusk",
+    "number": 7,
+    "name": "Staking Shadow",
+    "archiveName": "Sombra Asechante",
+    "rarity": "Epic",
+    "miningPower": 500,
+    "starter": "eclipse-nozzle",
+    "skills": [
+      {
+        "id": "eclipse-nozzle",
+        "name": "Eclipse Nozzle",
+        "evolution": "Abyssfire Trident"
+      },
+      {
+        "id": "rotor-quadrature",
+        "name": "Rotor Quadrature",
+        "evolution": "Fourfold Umbral Turbine"
+      },
+      {
+        "id": "split-umbra",
+        "name": "Split Umbra",
+        "evolution": "Bifurcated Blue Requiem"
+      },
+      {
+        "id": "orbit-shunt",
+        "name": "Orbit Shunt",
+        "evolution": "Dark-Cyan Vortex"
+      },
+      {
+        "id": "quartet-vigil",
+        "name": "Quartet Vigil",
+        "evolution": "Four Winds of the Eclipse"
+      }
+    ],
+    "origin": "Staking Shadow kept a blue flame alive through the long eclipse by turning its four fans one by one. The shift log has no other entry that night.",
+    "mining": "Controls airflow around a cold flame so $CORE traces stand out without heating the rock.",
+    "tactic": "Choose where the fight starts and leave a route clear on the opposite side."
+  },
+  {
+    "id": "nano-builder",
+    "metadataId": "mech-1",
+    "kind": "mech",
+    "number": 1,
+    "name": "Nano Builder",
+    "archiveName": "Nano Constructor",
+    "rarity": "Common",
+    "miningPower": 50,
+    "starter": "pad-compression",
+    "skills": [
+      {
+        "id": "pad-compression",
+        "name": "Pad Compression",
+        "evolution": "Ursine Nanopress"
+      },
+      {
+        "id": "scent-comparator",
+        "name": "Scent Comparator",
+        "evolution": "Alpha Trace Network"
+      },
+      {
+        "id": "den-rivets",
+        "name": "Den Rivets",
+        "evolution": "Bearhold Forge"
+      },
+      {
+        "id": "ursine-counterweight",
+        "name": "Ursine Counterweight",
+        "evolution": "Grizzly Balance Engine"
+      },
+      {
+        "id": "pack-blueprint",
+        "name": "Pack Blueprint",
+        "evolution": "Thousand-Paw Assembly"
+      }
+    ],
+    "origin": "Nano Builder spent its first shift repairing a basket instead of a drill. It figured the drill did not matter if the crew could not carry anything home.",
+    "mining": "Fits compact supports around fragile $CORE pockets before applying pressure.",
+    "tactic": "Pick ground with room to work and step out before a crowd closes around you."
+  },
+  {
+    "id": "prospecting-drone",
+    "metadataId": "mech-2",
+    "kind": "mech",
+    "number": 2,
+    "name": "Prospecting Drone",
+    "archiveName": "Dron de Prospección",
+    "rarity": "Common",
+    "miningPower": 60,
+    "starter": "survey-beam",
+    "skills": [
+      {
+        "id": "survey-beam",
+        "name": "Survey Beam",
+        "evolution": "Deepcore Lance"
+      },
+      {
+        "id": "vector-probes",
+        "name": "Vector Probes",
+        "evolution": "Excavation Cluster"
+      },
+      {
+        "id": "magnetron-field",
+        "name": "Magnetron Field",
+        "evolution": "Singularity Grid"
+      },
+      {
+        "id": "survey-sentry",
+        "name": "Survey Sentry",
+        "evolution": "Relay Bastion"
+      },
+      {
+        "id": "core-resonance",
+        "name": "Core Resonance",
+        "evolution": "Overclock Nova"
+      }
+    ],
+    "origin": "When the survey team lost its chalk map, the Prospecting Drone flew the entire route from memory. It refused to land until they copied the last turn.",
+    "mining": "Sweeps long passages to map likely $CORE seams before anyone commits to a dig.",
+    "tactic": "Give Survey Beam a clear line and leave room for a course correction."
+  },
+  {
+    "id": "small-wolf",
+    "metadataId": "mech-3",
+    "kind": "mech",
+    "number": 3,
+    "name": "Small Wolf",
+    "archiveName": "Pequeño Lobo",
+    "rarity": "Common",
+    "miningPower": 70,
+    "starter": "ear-intercept",
+    "skills": [
+      {
+        "id": "ear-intercept",
+        "name": "Ear Intercept",
+        "evolution": "Silver Echo Array"
+      },
+      {
+        "id": "pup-yip",
+        "name": "Pup Yip",
+        "evolution": "Packcall Staccato"
+      },
+      {
+        "id": "paw-scuff",
+        "name": "Paw Scuff",
+        "evolution": "Moonlit Scrape"
+      },
+      {
+        "id": "tail-rudder",
+        "name": "Tail Rudder",
+        "evolution": "Lunar Rudder"
+      },
+      {
+        "id": "den-signal",
+        "name": "Den Signal",
+        "evolution": "Sanctuary Frequency"
+      }
+    ],
+    "origin": "Small Wolf mistook the low hum of a busted cable for a lonely voice. It repaired the cable and still stops at the junction to listen.",
+    "mining": "Reads sound conducted through wall supports to trace buried $CORE channels.",
+    "tactic": "Turn early toward a clear lane when you see the pack push from the side."
+  },
+  {
+    "id": "precise-spark",
+    "metadataId": "mech-4",
+    "kind": "mech",
+    "number": 4,
+    "name": "Precise Spark",
+    "archiveName": "Chispa Precisa",
+    "rarity": "Common",
+    "miningPower": 80,
+    "starter": "vibrissa-contact",
+    "skills": [
+      {
+        "id": "vibrissa-contact",
+        "name": "Vibrissa Contact",
+        "evolution": "Electrostatic Whisker Grid"
+      },
+      {
+        "id": "purr-resonator",
+        "name": "Purr Resonator",
+        "evolution": "Thunder Purr"
+      },
+      {
+        "id": "arc-scratches",
+        "name": "Arc Scratches",
+        "evolution": "Ionized Claw Comb"
+      },
+      {
+        "id": "capacitor-pounce",
+        "name": "Capacitor Pounce",
+        "evolution": "Fulgur Leap"
+      },
+      {
+        "id": "fur-discharge",
+        "name": "Fur Discharge",
+        "evolution": "Corona Mantle"
+      }
+    ],
+    "origin": "The workshop gave Precise Spark a tool belt, then watched it fix a sensor with a single whisker. It wears the belt anyway, to carry spare parts for the crew.",
+    "mining": "Feels small electrical differences to locate $CORE inclusions without opening the whole panel.",
+    "tactic": "Take a clean approach instead of letting several Scammers force contact at once."
+  },
+  {
+    "id": "stable-circuit",
+    "metadataId": "mech-5",
+    "kind": "mech",
+    "number": 5,
+    "name": "Stable Circuit",
+    "archiveName": "Circuito Estable",
+    "rarity": "Common",
+    "miningPower": 90,
+    "starter": "acorn-cache",
+    "skills": [
+      {
+        "id": "acorn-cache",
+        "name": "Acorn Cache",
+        "evolution": "Midnight Seed Vault"
+      },
+      {
+        "id": "load-equalizer",
+        "name": "Load Equalizer",
+        "evolution": "Obsidian Bus Regulator"
+      },
+      {
+        "id": "tail-flywheel",
+        "name": "Tail Flywheel",
+        "evolution": "Nocturnal Inertia Engine"
+      },
+      {
+        "id": "shadow-incisors",
+        "name": "Shadow Incisors",
+        "evolution": "Eclipse Ratchet Jaws"
+      },
+      {
+        "id": "clasp-capacitor",
+        "name": "Clasp Capacitor",
+        "evolution": "Darkcore Stabilizer"
+      }
+    ],
+    "origin": "Stable Circuit kept backup parts in places no procedure manual would suggest. The whole lower forge ran on those little caches after the line failed.",
+    "mining": "Stages small $CORE samples at reliable waypoints so the survey can be checked against the next shift.",
+    "tactic": "Control one approach at a time rather than chasing every interruption."
+  },
+  {
+    "id": "titanium-screw",
+    "metadataId": "mech-6",
+    "kind": "mech",
+    "number": 6,
+    "name": "Titanium Screw",
+    "archiveName": "Tornillo de Titanio",
+    "rarity": "Common",
+    "miningPower": 100,
+    "starter": "threaded-bolt",
+    "skills": [
+      {
+        "id": "threaded-bolt",
+        "name": "Threaded Bolt",
+        "evolution": "Double Helix"
+      },
+      {
+        "id": "polarity-coupler",
+        "name": "Polarity Coupler",
+        "evolution": "Alternating Poles"
+      },
+      {
+        "id": "flywheel-bank",
+        "name": "Flywheel Bank",
+        "evolution": "Crossdrive Dynamo"
+      },
+      {
+        "id": "arc-weld",
+        "name": "Arc Weld",
+        "evolution": "Twin Welding"
+      },
+      {
+        "id": "checker-foundry",
+        "name": "Checker Foundry",
+        "evolution": "Quantum Foundry"
+      }
+    ],
+    "origin": "Titanium Screw started out as the fastener nobody could remove. It learned to move when the forge needed a repair beyond the last bridge.",
+    "mining": "Anchors rigs at an angle that lets drills follow a $CORE seam without slipping.",
+    "tactic": "Set your line before committing to a bolt; do not let a pack close behind you."
+  },
+  {
+    "id": "nano-builder-alpha",
+    "metadataId": "mech-7",
+    "kind": "mech",
+    "number": 7,
+    "name": "Nano Builder Alpha",
+    "archiveName": "Nano Constructor Alfa",
+    "rarity": "Epic",
+    "miningPower": 500,
+    "starter": "rank-relay",
+    "skills": [
+      {
+        "id": "rank-relay",
+        "name": "Rank Relay",
+        "evolution": "Alpha Command Backbone"
+      },
+      {
+        "id": "pursuit-ratchet",
+        "name": "Pursuit Ratchet",
+        "evolution": "Relentless Pack Servo"
+      },
+      {
+        "id": "priority-fang",
+        "name": "Priority Fang",
+        "evolution": "Overlord Execution Fang"
+      },
+      {
+        "id": "dominance-helix",
+        "name": "Dominance Helix",
+        "evolution": "Red Sovereign Howl"
+      },
+      {
+        "id": "flank-verdict",
+        "name": "Flank Verdict",
+        "evolution": "Iron Pack Encirclement"
+      }
+    ],
+    "origin": "Nano Builder Alpha's first command was to dismantle its own podium for bridge parts. The crew still meets beside the bridge instead.",
+    "mining": "Coordinates a sequence of support builds so multiple crews can reach the same $CORE network safely.",
+    "tactic": "Set the direction of the encounter before the horde dictates it."
+  },
+  {
+    "id": "constan-sprout",
+    "metadataId": "plant-1",
+    "kind": "plant",
+    "number": 1,
+    "name": "Constan Sprout",
+    "archiveName": "Brote Constante",
+    "rarity": "Common",
+    "miningPower": 50,
+    "starter": "rotor-return",
+    "skills": [
+      {
+        "id": "rotor-return",
+        "name": "Rotor Return",
+        "evolution": "Twin Harvest"
+      },
+      {
+        "id": "germination-fork",
+        "name": "Germination Fork",
+        "evolution": "Fractal Bloom"
+      },
+      {
+        "id": "graft-rail",
+        "name": "Graft Rail",
+        "evolution": "Living Trellis"
+      },
+      {
+        "id": "spore-relay",
+        "name": "Spore Relay",
+        "evolution": "Perennial Relay"
+      },
+      {
+        "id": "orchard-loom",
+        "name": "Orchard Loom",
+        "evolution": "Fourfold Harvest"
+      }
+    ],
+    "origin": "Constan Sprout grew around a broken fan until both could turn together. The crew still oils the old bearing so it remembers the difference.",
+    "mining": "Uses a returning rotor draft to sweep dry soil off exposed $CORE threads.",
+    "tactic": "Keep a return lane clear instead of following the first swing into a crowd."
+  },
+  {
+    "id": "young-root",
+    "metadataId": "plant-2",
+    "kind": "plant",
+    "number": 2,
+    "name": "Young Root",
+    "archiveName": "Raíz Joven",
+    "rarity": "Common",
+    "miningPower": 60,
+    "starter": "paired-exhaust",
+    "skills": [
+      {
+        "id": "paired-exhaust",
+        "name": "Paired Exhaust",
+        "evolution": "Twin Canopy Jets"
+      },
+      {
+        "id": "counterrotor-wake",
+        "name": "Counterrotor Wake",
+        "evolution": "Opposing Gale Crowns"
+      },
+      {
+        "id": "fan-brake",
+        "name": "Fan Brake",
+        "evolution": "Reverse Thrust Wall"
+      },
+      {
+        "id": "draft-inversion",
+        "name": "Draft Inversion",
+        "evolution": "Breathing Cyclone"
+      },
+      {
+        "id": "aerated-roots",
+        "name": "Aerated Roots",
+        "evolution": "Deepwind Rootways"
+      }
+    ],
+    "origin": "Young Root used its twin fans to breathe under a collapsed shelf. When the rescuers arrived, it had already made breathing room for two others.",
+    "mining": "Vents dust from tight root channels to expose $CORE where ordinary air cannot reach.",
+    "tactic": "Keep to ground where an approach on either side is still visible."
+  },
+  {
+    "id": "evergreen-leaf",
+    "metadataId": "plant-3",
+    "kind": "plant",
+    "number": 3,
+    "name": "Evergreen Leaf",
+    "archiveName": "Hoja Perenne",
+    "rarity": "Common",
+    "miningPower": 70,
+    "starter": "stomatal-breath",
+    "skills": [
+      {
+        "id": "stomatal-breath",
+        "name": "Stomatal Breath",
+        "evolution": "Twin Stomatal Choir"
+      },
+      {
+        "id": "fourfold-stance",
+        "name": "Fourfold Stance",
+        "evolution": "Perennial Footing"
+      },
+      {
+        "id": "leaf-venation",
+        "name": "Leaf Venation",
+        "evolution": "Living Veinwork"
+      },
+      {
+        "id": "petiole-snap",
+        "name": "Petiole Snap",
+        "evolution": "Flexible Boughs"
+      },
+      {
+        "id": "evergreen-shed",
+        "name": "Evergreen Shed",
+        "evolution": "Perpetual Renewal"
+      }
+    ],
+    "origin": "Evergreen Leaf held its four-foot stance all night while a railing was replaced. By morning three other Petits had fallen asleep against it.",
+    "mining": "Steadies soft ground while controlled airflow separates $CORE dust from leaf litter.",
+    "tactic": "Hold only as long as you have a clear retreat; go before the pack closes."
+  },
+  {
+    "id": "sharp-thorn",
+    "metadataId": "plant-4",
+    "kind": "plant",
+    "number": 4,
+    "name": "Sharp Thorn",
+    "archiveName": "Espina Afilada",
+    "rarity": "Common",
+    "miningPower": 80,
+    "starter": "thorn-volley",
+    "skills": [
+      {
+        "id": "thorn-volley",
+        "name": "Thorn Volley",
+        "evolution": "Briar Barrage"
+      },
+      {
+        "id": "root-lattice",
+        "name": "Root Lattice",
+        "evolution": "Verdant Circuit"
+      },
+      {
+        "id": "bramble-guard",
+        "name": "Bramble Guard",
+        "evolution": "Ironbloom Aegis"
+      },
+      {
+        "id": "seed-pods",
+        "name": "Seed Pods",
+        "evolution": "Bloom Sentinels"
+      },
+      {
+        "id": "overgrowth-pulse",
+        "name": "Overgrowth Pulse",
+        "evolution": "Worldroot Bloom"
+      }
+    ],
+    "origin": "Sharp Thorn learned how to mark a safe trail by pointing every thorn away from the drop. It still gets annoyed when someone reads the marks backwards.",
+    "mining": "Picks trapped $CORE grains out of fibrous deposits with individual thorns.",
+    "tactic": "Find a clean lane for the volley instead of reacting from the middle of a pack."
+  },
+  {
+    "id": "sap-flow",
+    "metadataId": "plant-5",
+    "kind": "plant",
+    "number": 5,
+    "name": "Sap Flow",
+    "archiveName": "Flujo de Savia",
+    "rarity": "Common",
+    "miningPower": 90,
+    "starter": "xylem-lift",
+    "skills": [
+      {
+        "id": "xylem-lift",
+        "name": "Xylem Lift",
+        "evolution": "Crownward Ascent"
+      },
+      {
+        "id": "phloem-loop",
+        "name": "Phloem Loop",
+        "evolution": "Living Transport"
+      },
+      {
+        "id": "resin-set",
+        "name": "Resin Set",
+        "evolution": "Amber Heart"
+      },
+      {
+        "id": "sap-graft",
+        "name": "Sap Graft",
+        "evolution": "Vascular Union"
+      },
+      {
+        "id": "pressure-valve",
+        "name": "Pressure Valve",
+        "evolution": "Heartwood Pressure"
+      }
+    ],
+    "origin": "Sap Flow plugged a leaking haul line with resin from its own shoulder. The repair is still there; someone even painted a shift number over it.",
+    "mining": "Lifts fine $CORE through narrow channels and uses resin to keep samples from scattering.",
+    "tactic": "Watch the lane where enemies cluster and keep yourself free to move."
+  },
+  {
+    "id": "dormant-seed",
+    "metadataId": "plant-6",
+    "kind": "plant",
+    "number": 6,
+    "name": "Dormant Seed",
+    "archiveName": "Semilla Durmiente",
+    "rarity": "Common",
+    "miningPower": 100,
+    "starter": "imbibition",
+    "skills": [
+      {
+        "id": "imbibition",
+        "name": "Imbibition Ring",
+        "evolution": "Rainwake Germination"
+      },
+      {
+        "id": "radicle-path",
+        "name": "Radicle Path",
+        "evolution": "Ancient Taproot"
+      },
+      {
+        "id": "testa-split",
+        "name": "Testa Split",
+        "evolution": "Heartwood Release"
+      },
+      {
+        "id": "cotyledon-fold",
+        "name": "Cotyledon Fold",
+        "evolution": "First Canopy"
+      },
+      {
+        "id": "samara-spiral",
+        "name": "Samara Spiral",
+        "evolution": "Arboreal Seedfall"
+      }
+    ],
+    "origin": "Dormant Seed slept through three shift rotations and woke the instant water touched the old mark on its shell. It insists the timing was intentional.",
+    "mining": "Waits for moisture to loosen dry soil before lifting brittle $CORE deposits.",
+    "tactic": "Leave room around the ring instead of letting a wave stand on top of you."
+  },
+  {
+    "id": "millennial-sprout",
+    "metadataId": "plant-7",
+    "kind": "plant",
+    "number": 7,
+    "name": "Millennial Sprout",
+    "archiveName": "Brote Milenario",
+    "rarity": "Epic",
+    "miningPower": 500,
+    "starter": "boundary-oath",
+    "skills": [
+      {
+        "id": "boundary-oath",
+        "name": "Boundary Oath",
+        "evolution": "Ancient Forest Covenant"
+      },
+      {
+        "id": "watchful-bloom",
+        "name": "Watchful Bloom",
+        "evolution": "Elder Sentinel Blossoms"
+      },
+      {
+        "id": "grove-gate",
+        "name": "Grove Gate",
+        "evolution": "Sanctuary Portcullis"
+      },
+      {
+        "id": "canopy-verdict",
+        "name": "Canopy Verdict",
+        "evolution": "Thousand-Year Judgment"
+      },
+      {
+        "id": "heartwood-vigil",
+        "name": "Heartwood Vigil",
+        "evolution": "Millennial Guardianship"
+      }
+    ],
+    "origin": "Millennial Sprout guarded the same boundary stone long after the survey paint faded. When the old map resurfaced, the stone was still exactly where it belonged.",
+    "mining": "Protects the roots that stabilize deep $CORE galleries before anyone opens a fresh cut.",
+    "tactic": "Choose the boundary you want to defend and keep a path open along it."
+  },
+  {
+    "id": "poissonous-scale",
+    "metadataId": "reptile-1",
+    "kind": "reptile",
+    "number": 1,
+    "name": "Poissonous Scale",
+    "archiveName": "Escama Venenosa",
+    "rarity": "Common",
+    "miningPower": 50,
+    "starter": "twin-venom",
+    "skills": [
+      {
+        "id": "twin-venom",
+        "name": "Twin Venom",
+        "evolution": "Hydra Venom"
+      },
+      {
+        "id": "toxic-scales",
+        "name": "Toxic Scales",
+        "evolution": "Plague Scales"
+      },
+      {
+        "id": "venom-fangs",
+        "name": "Venom Fangs",
+        "evolution": "Royal Envenomation"
+      },
+      {
+        "id": "miasma-breath",
+        "name": "Miasma Breath",
+        "evolution": "Virulent Miasma"
+      },
+      {
+        "id": "toxin-catalyst",
+        "name": "Toxin Catalyst",
+        "evolution": "Venom Apotheosis"
+      }
+    ],
+    "origin": "Poissonous Scale left two bright marks on a gate to prove both springs still worked. Now the crew uses the pair as its sign for a passage tested twice.",
+    "mining": "Uses two separate probes to loosen ore crust and sort exposed $CORE from waste.",
+    "tactic": "Choose an approach with space to reposition between twin strikes."
+  },
+  {
+    "id": "cunning-gecko",
+    "metadataId": "reptile-2",
+    "kind": "reptile",
+    "number": 2,
+    "name": "Cunning Gecko",
+    "archiveName": "Gecko Astuto",
+    "rarity": "Common",
+    "miningPower": 60,
+    "starter": "predictive-pin",
+    "skills": [
+      {
+        "id": "predictive-pin",
+        "name": "Predictive Pin",
+        "evolution": "Futureproof Pin"
+      },
+      {
+        "id": "adhesive-check",
+        "name": "Adhesive Check",
+        "evolution": "Sticky Gambit"
+      },
+      {
+        "id": "counterfeit-tail",
+        "name": "Counterfeit Tail",
+        "evolution": "Perfect Tail Double"
+      },
+      {
+        "id": "prism-planner",
+        "name": "Prism Planner",
+        "evolution": "Grandmaster Prism"
+      },
+      {
+        "id": "checkmate-grid",
+        "name": "Checkmate Grid",
+        "evolution": "Royal Checkmate"
+      }
+    ],
+    "origin": "Cunning Gecko never copied the official route map. Its own map showed the footsteps a patrol had not made yet.",
+    "mining": "Studies the tiny shifts in fractured stone to choose where a $CORE face will separate.",
+    "tactic": "Anticipate where the pack is going and do not chase where it already was."
+  },
+  {
+    "id": "slippery-shield",
+    "metadataId": "reptile-3",
+    "kind": "reptile",
+    "number": 3,
+    "name": "Slippery Shield",
+    "archiveName": "Escudo Resbaladizo",
+    "rarity": "Common",
+    "miningPower": 70,
+    "starter": "skid-bash",
+    "skills": [
+      {
+        "id": "skid-bash",
+        "name": "Skid Bash",
+        "evolution": "Glacier Skid"
+      },
+      {
+        "id": "shell-guard",
+        "name": "Shell Guard",
+        "evolution": "Bastion Guard"
+      },
+      {
+        "id": "rebound-plates",
+        "name": "Rebound Plates",
+        "evolution": "Reactive Carapace"
+      },
+      {
+        "id": "scute-orbit",
+        "name": "Scute Orbit",
+        "evolution": "Aegis Constellation"
+      },
+      {
+        "id": "citadel-release",
+        "name": "Citadel Release",
+        "evolution": "Fortress Unbound"
+      }
+    ],
+    "origin": "Slippery Shield slid down a flooded chute far enough to find a missing winch. It dragged the winch back up the dry way, which took the rest of the shift.",
+    "mining": "Redirects runoff carrying $CORE fines into shallow traps near the wall.",
+    "tactic": "Use open ground for the skid and keep space beyond your first target."
+  },
+  {
+    "id": "quick-bite",
+    "metadataId": "reptile-4",
+    "kind": "reptile",
+    "number": 4,
+    "name": "Quick Bite",
+    "archiveName": "Mordida Rápida",
+    "rarity": "Common",
+    "miningPower": 80,
+    "starter": "snap-bite",
+    "skills": [
+      {
+        "id": "snap-bite",
+        "name": "Snap Bite",
+        "evolution": "Overbite Circuit"
+      },
+      {
+        "id": "tension-tether",
+        "name": "Tension Tether",
+        "evolution": "Livewire Leash"
+      },
+      {
+        "id": "fang-conveyor",
+        "name": "Fang Conveyor",
+        "evolution": "Guillotine Track"
+      },
+      {
+        "id": "echo-brand",
+        "name": "Echo Brand",
+        "evolution": "Predator Verdict"
+      },
+      {
+        "id": "apex-crusher",
+        "name": "Apex Crusher",
+        "evolution": "Sovereign Clamp"
+      }
+    ],
+    "origin": "Quick Bite spent its first week snapping at a chain hoist. The older workers finally let it try the lock no tool could reach.",
+    "mining": "Nips the thin mineral bridges between loose pieces of $CORE-bearing stone.",
+    "tactic": "Wait for close range, strike where there is a gap, and make room again."
+  },
+  {
+    "id": "cold-blood",
+    "metadataId": "reptile-5",
+    "kind": "reptile",
+    "number": 5,
+    "name": "Cold Blood Hatchling",
+    "archiveName": "Sangre Fría",
+    "rarity": "Common",
+    "miningPower": 90,
+    "starter": "horn-arc",
+    "skills": [
+      {
+        "id": "horn-arc",
+        "name": "Twin Horn Arc",
+        "evolution": "Polar Crown"
+      },
+      {
+        "id": "static-crest",
+        "name": "Horn Capacitors",
+        "evolution": "Antler Tempest"
+      },
+      {
+        "id": "neon-shed",
+        "name": "Horn Echo Fence",
+        "evolution": "Resonant Horn Fence"
+      },
+      {
+        "id": "volt-tongue",
+        "name": "Horn Lance",
+        "evolution": "Twin Antenna Lances"
+      },
+      {
+        "id": "cold-core-surge",
+        "name": "Bipolar Crown",
+        "evolution": "Aurora Crown"
+      }
+    ],
+    "origin": "Cold Blood Hatchling sleeps where hot and cold rails meet. A wrong rail temperature wakes it before the station alarm does.",
+    "mining": "Follows temperature changes to find $CORE caught between two layers of rock.",
+    "tactic": "Face a clear approach so the two-horn opening does not pull you into a crowd."
+  },
+  {
+    "id": "caiman-hatchling",
+    "metadataId": "reptile-6",
+    "kind": "reptile",
+    "number": 6,
+    "name": "Caiman Hatchling",
+    "archiveName": "Cría de Caimán",
+    "rarity": "Common",
+    "miningPower": 100,
+    "starter": "reed-ambush",
+    "skills": [
+      {
+        "id": "reed-ambush",
+        "name": "Reed Ambush",
+        "evolution": "Mangrove Pounce"
+      },
+      {
+        "id": "silt-tracks",
+        "name": "Silt Tracks",
+        "evolution": "Delta Footprints"
+      },
+      {
+        "id": "nest-guard",
+        "name": "Nest Guard",
+        "evolution": "Brood Sanctuary"
+      },
+      {
+        "id": "hatchling-chirp",
+        "name": "Hatchling Chirp",
+        "evolution": "Wetland Chorus"
+      },
+      {
+        "id": "juvenile-roll",
+        "name": "Juvenile Roll",
+        "evolution": "Caiman Corkscrew"
+      }
+    ],
+    "origin": "Caiman Hatchling built a hide of reeds beside the sump. The crew was halfway through taking it down when it pointed out the prints outside.",
+    "mining": "Samples submerged gravel quietly so disturbed sediment does not bury the $CORE again.",
+    "tactic": "Read the approach before stepping out; reserve a second route if the first closes."
+  },
+  {
+    "id": "sovereign-caiman",
+    "metadataId": "reptile-7",
+    "kind": "reptile",
+    "number": 7,
+    "name": "Sovereign Caiman",
+    "archiveName": "Caimán Soberano",
+    "rarity": "Epic",
+    "miningPower": 500,
+    "starter": "crown-verdict",
+    "skills": [
+      {
+        "id": "crown-verdict",
+        "name": "Crown Verdict",
+        "evolution": "Imperial Judgment"
+      },
+      {
+        "id": "royal-procession",
+        "name": "Royal Procession",
+        "evolution": "Imperial Vanguard"
+      },
+      {
+        "id": "tribunal-seal",
+        "name": "Tribunal Seal",
+        "evolution": "High Council"
+      },
+      {
+        "id": "tribute-edict",
+        "name": "Tribute Edict",
+        "evolution": "Imperial Tribute"
+      },
+      {
+        "id": "succession-crown",
+        "name": "Succession Crown",
+        "evolution": "Dynasty Eternal"
+      }
+    ],
+    "origin": "Sovereign Caiman never wore a crown until the crew made one from broken survey rings. The rings commemorate three shafts it ordered shut before they gave way.",
+    "mining": "Directs deep surveying from stable ground so the crew knows which $CORE seams to leave untouched.",
+    "tactic": "Claim open ground first so the pack cannot dictate where you make your stand."
+  }
+]
