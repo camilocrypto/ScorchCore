@@ -6,6 +6,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import type React from "react";
 import { useEffect, useState } from "react";
+import { SurvivorLink } from "@/components/survivor/SurvivorLink";
 import { ConnectWallet } from "@/components/wallet";
 import { PUBLIC_NAV_ITEMS } from "@/lib/constants/routes";
 import { useWallet } from "@/lib/hooks/user/useWallet";
@@ -146,8 +147,9 @@ export const Header: React.FC = () => {
           )}
         </nav>
 
-        {/* Right side: Wallet + Mobile toggle */}
-        <div className="flex items-center gap-3">
+        {/* Right side: Survivor, wallet and mobile toggle */}
+        <div className="flex shrink-0 items-center gap-2 sm:gap-3">
+          {pathname === "/" && <SurvivorLink />}
           <div className="hidden lg:block">
             <ConnectWallet />
           </div>

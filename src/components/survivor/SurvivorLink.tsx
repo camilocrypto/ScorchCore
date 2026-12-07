@@ -1,5 +1,6 @@
 "use client";
 
+import { Play } from "lucide-react";
 import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
 import {
@@ -8,6 +9,7 @@ import {
   SURVIVOR_URL,
   type SurvivorSession,
 } from "@/lib/survivor/session";
+import styles from "./SurvivorLink.module.css";
 import { SurvivorPicker } from "./SurvivorPicker";
 
 export function SurvivorLink() {
@@ -37,7 +39,7 @@ export function SurvivorLink() {
       <a
         href={SURVIVOR_URL}
         aria-label="Play ScorchCore Survivor"
-        className="mt-5 inline-block rounded-sm align-middle focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cyan-300"
+        className={styles.link}
         onClick={(event) => {
           if (
             event.button ||
@@ -60,9 +62,10 @@ export function SurvivorLink() {
           alt=""
           width={640}
           height={320}
-          sizes="(max-width: 640px) 152px, 192px"
-          className="h-auto w-38 sm:w-48"
+          sizes="(max-width: 480px) 88px, 104px"
+          className={styles.logo}
         />
+        <Play aria-hidden="true" className={styles.play} fill="currentColor" />
       </a>
       {session && (
         <SurvivorPicker
