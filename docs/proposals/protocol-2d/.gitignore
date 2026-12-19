@@ -1,0 +1,11 @@
+# Keep local copies of restricted artwork out of the public branch.
+site/sprites/
+site/art/*.webp
+!site/art/alchemical-forge-core.webp
+!site/art/background-transmute.webp
+!site/art/heart-lab.webp
+!site/art/input-ice-chamber.webp
+!site/art/vessel.webp
+*.zip
+__pycache__/
+.env*

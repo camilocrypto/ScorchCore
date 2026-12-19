@@ -3,5 +3,10 @@
     "env": {
       "VERCEL_PRERENDER_METADATA_BOUNDARY": "1"
     }
+  },
+  "git": {
+    "deploymentEnabled": {
+      "proposal/protocol-2d": false
+    }
   }
 }

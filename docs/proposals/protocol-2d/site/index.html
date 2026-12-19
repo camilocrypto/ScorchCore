@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#060b13">
+<meta name="robots" content="noindex,nofollow">
+<title>ScorchCore Protocol · The Elemental Forge</title>
+<link rel="icon" href="./art/icon.png">
+<link rel="preload" href="./fonts/CormorantGaramond_700Bold.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="./art/heart-lab.webp" as="image">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.25"/><ellipse cx="12" cy="12" rx="4.4" ry="9.25"/><path d="M3 12h18"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+<symbol id="key" viewBox="0 0 24 24"><path d="M10.3 13.7a6 6 0 1 1 3.3 3.3L11 19.6H8v2.2H3.2v-4.2z"/><circle cx="16.4" cy="7.6" r="1.45"/></symbol>
+<symbol id="pad" viewBox="0 0 24 24"><path d="M7 5.4c-2.9 0-3.8 2.1-4.4 5.5l-1 5.8c-.6 3.2 2.1 4.3 4.3 2l3-3h6.2l3 3c2.2 2.3 4.9 1.2 4.3-2l-1-5.8c-.6-3.4-1.5-5.5-4.4-5.5z"/><path d="M7 8.7v4m-2-2h4M15 11.9h.1m2.8-2.6h.1"/></symbol>
+<symbol id="hammer" viewBox="0 0 24 24"><path d="m10.2 3.7 2.1-2.1 10.1 10.1-2.1 2.1-1.6-.5-1.4 1.4-8-8 1.4-1.4zM10.5 8.2 2 16.7l-1 2.7 2.6 2.5 2.7-1L14.8 12m-4.7 4.8 6.4-6.4M11 22h11" fill="none"/><path d="m9 5 10 10 1-2-8-9z" fill="currentColor"/></symbol>
+<symbol id="gem" viewBox="0 0 24 24"><path d="m12 2 7 10-7 10-7-10zM12 7v10M2 12h4m12 0h4"/></symbol>
+<symbol id="menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+<symbol id="rune" viewBox="0 0 24 24"><path d="m12 1 7.7 8-3.1 10-4.6 4-4.6-4-3.1-10zM12 1 9.5 10 12 23l2.5-13L12 1M4.5 9l5 1m5 0 5-1"/></symbol>
+<symbol id="plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+<symbol id="check" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></symbol>
+<symbol id="star" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 0c1.5 9 3 10.5 12 12-9 1.5-10.5 3-12 12C10.5 15 9 13.5 0 12 9 10.5 10.5 9 12 0Z"/></symbol>
+</defs>
+</svg>
+<a class="skip" href="#home" data-t="skip">Go to main content</a>
+<header id="top">
+ <div class="topline">
+  <a class="brand" href="#home" aria-label="ScorchCore Protocol"><img src="art/icon.png" alt="" width="56" height="56"><span>ScorchCore<small>Protocol</small></span></a>
+  <nav id="mainnav" aria-label="Menu">
+    <a href="#home" data-t="home" class="active">Overview</a>
+    <a href="#miners" data-t="geodes">CoreMiners</a>
+    <a href="#survivor">Survivor</a>
+    <div class="navbox">
+     <button id="learn" aria-expanded="false" aria-controls="links"><span data-t="resources">Resources</span><svg><use href="#down"/></svg></button>
+     <div class="pop" id="links" hidden>
+       <a href="https://scorchcore.xyz/" target="_blank" rel="noopener" data-t="wallet">Wallet on scorchcore.xyz</a>
+       <a href="#faq" data-t="faq">FAQ</a>
+       <a href="https://scorchcore.xyz/pdf/Manual_forja.pdf" target="_blank" rel="noopener" data-t="manual">Forge manual</a>
+       <a href="https://scorchcore.xyz/terminology" target="_blank" rel="noopener" data-t="glossary">Terminology</a>
+       <a href="https://scorchcore.xyz/tokenomics" target="_blank" rel="noopener">Tokenomics</a>
+       <a href="https://scorchcore.xyz/team" target="_blank" rel="noopener" data-t="team">Team</a>
+     </div>
+    </div>
+    <a class="mobileonly" href="#early" data-t="early">Early access</a>
+  </nav>
+  <div class="tools">
+    <div class="navbox">
+      <button id="language" aria-expanded="false" aria-controls="languages" aria-label="Language / Idioma"><svg><use href="#globe"/></svg><span id="locale">EN</span><svg><use href="#down"/></svg></button>
+      <div class="pop" id="languages" hidden><button data-locale="en" lang="en">English</button><button data-locale="es" lang="es">Español</button></div>
+    </div>
+    <a class="btn brass small" href="#early"><svg><use href="#key"/></svg><span data-t="early">Early access</span></a>
+    <button id="burger" aria-label="Menu" aria-expanded="false" aria-controls="mainnav"><svg><use href="#menu"/></svg></button>
+  </div>
+ </div>
+</header>
+<main>
+<section id="home" class="hero">
+ <div class="scene">
+   <img class="vault" src="art/heart-lab.webp" fetchpriority="high" width="1838" height="856" alt="">
+   <span class="haze"></span><div id="embers"></div>
+   <button class="stone" data-forge aria-haspopup="dialog" aria-label="Try the forge"><img src="art/egg.webp" alt="" width="448" height="604" fetchpriority="high"></button>
+ </div>
+ <div class="wrap intro">
+  <div class="kicker"><i></i><span data-t="kicker">Digital alchemy on Ronin</span></div>
+  <h1><span data-t="title">Awaken your</span><em>CoreMiner</em></h1>
+  <p data-t="intro">Turn dormant NFTs into Alchemical Geodes and discover the CoreMiners hidden inside.</p>
+  <div class="actions">
+   <button class="btn primary" data-forge aria-haspopup="dialog"><svg><use href="#hammer"/></svg><span data-t="try">Try the forge</span></button>
+   <a class="btn second" href="https://survivor.scorchcore.xyz/?profile=1" target="_blank" rel="noopener"><svg><use href="#pad"/></svg><span data-t="play">Play Survivor</span></a>
+  </div>
+  <div class="notice"><span class="signal"></span><strong>Ronin Testnet</strong><b></b><span data-t="free">No wallet needed for the demo</span></div>
+ </div>
+</section>
+<section class="journey" aria-label="Transmutation">
+ <div class="ornament"><i></i></div>
+ <div class="wrap path" id="path"></div>
+ <div id="stageInfo" class="wrap" hidden></div>
+</section>
+<section id="miners" class="collection">
+ <div class="wrap">
+  <div class="kicker center"><i></i><span data-t="collection">Petit collection</span><i></i></div>
+  <h2 data-t="meet">Inside a Petit geode</h2>
+  <p data-t="browse">Choose a class, then tap one of its seven CoreMiners to see it in action.</p>
+  <div class="classes" id="classes" role="group" aria-label="Classes"></div>
+  <div id="outcomes"></div>
+  <button id="tryClass" class="btn brass" aria-haspopup="dialog"></button>
+ </div>
+</section>
+<section id="survivor" class="game">
+ <div class="ornament"><i></i></div>
+ <div class="wrap gamewrap">
+  <div class="insignia" aria-hidden="true">
+   <img loading="lazy" alt="" src="art/survivor-emblem.webp">
+   <div id="squad"></div>
+  </div>
+  <div class="blurb">
+   <div class="kicker"><i></i><span data-t="game">Arcade</span></div>
+   <h2>ScorchCore <em>Survivor</em></h2>
+   <p data-t="surv">Choose a CoreMiner and dodge waves of Scammers. Gather minerals, evolve your skills and see how long you can last.</p>
+   <a class="btn primary" href="https://survivor.scorchcore.xyz/?profile=1" target="_blank" rel="noopener"><svg><use href="#pad"/></svg><span data-t="play">Play Survivor</span></a>
+  </div>
+ </div>
+</section>
+<div class="wrap questions">
+ <section id="early">
+   <div class="kicker"><i></i>Ronin Testnet</div>
+   <h2 data-t="early">Early access</h2>
+   <p data-t="wait">Join the mainnet waitlist on the official ScorchCore site. You’ll need your wallet and email there.</p>
+   <a href="https://scorchcore.xyz/#whitelist" class="btn primary" target="_blank" rel="noopener"><svg><use href="#key"/></svg><span data-t="access">Visit the waitlist</span></a>
+   <a class="official-link" href="https://scorchcore.xyz/" target="_blank" rel="noopener" data-t="account">Connect wallet on scorchcore.xyz</a>
+ </section>
+ <section id="faq">
+   <h3 data-t="faq">FAQ</h3>
+   <div id="answers"></div>
+ </section>
+</div>
+</main>
+<footer>
+ <div class="wrap">
+  <a class="brand" href="#home"><img loading="lazy" src="art/icon.png" alt="" width="56" height="56"><span>ScorchCore<small>Protocol</small></span></a>
+  <div class="footnav">
+   <a href="https://scorchcore.xyz/" target="_blank" rel="noopener" data-t="official">Official site</a>
+   <a href="https://scorchcore.xyz/pdf/Manual_forja.pdf" target="_blank" rel="noopener" data-t="manual">Forge manual</a>
+   <a href="https://scorchcore.xyz/tokenomics" target="_blank" rel="noopener">Tokenomics</a>
+   <a href="https://scorchcore.xyz/team" target="_blank" rel="noopener" data-t="team">Team</a>
+   <a href="https://x.com/ScorchCoreLatam" target="_blank" rel="noopener">X</a>
+   <a href="https://instagram.com/prospectorzero" target="_blank" rel="noopener">Instagram</a>
+  </div>
+ </div>
+</footer>
+<dialog id="modal" aria-labelledby="dt">
+ <div class="dialogbox">
+  <button id="closeModal" aria-label="Close"><svg><use href="#close"/></svg></button>
+  <div id="screen"></div>
+ </div>
+</dialog>
+</body>
+</html>
