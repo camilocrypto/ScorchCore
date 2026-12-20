@@ -65,16 +65,14 @@ class ScorchGlowingSparks extends HTMLElement {
    const control=this.closest("[data-sparks-scene]")?.querySelector("[data-toggle-sparks]");
    const motion=matchMedia("(prefers-reduced-motion: reduce)");
    let enabled=true;try{enabled=localStorage.getItem(preference)!=="off"}catch{}
+   let animateAgainstPreference=false;
+   const mayAnimate=()=>!motion.matches || animateAgainstPreference;
    const particles=Array.from({length:155},()=>({x:Math.random(),y:Math.random(),size:.5+Math.random()*1.3,phase:Math.random()*Math.PI*2,violet:Math.random()<.34}));
    let width=0,height=0,frame=0,last=0,elapsed=0,visible=!window.IntersectionObserver;
-   const canRun=()=>enabled && !motion.matches && !document.hidden && visible && width>0 && height>0;
+   const canShow=()=>enabled && !document.hidden && visible && width>0 && height>0;
+   const canRun=()=>canShow() && mayAnimate();
    const clear=()=>ctx.clearRect(0,0,width,height);
-   function tick(now){
-     frame=0;
-     if(!canRun()){last=0;return}
-     if(!last || now-last>=1000/30){
-       elapsed+=last ? Math.min(.1,(now-last)/1000) : 0;
-       last=now;
+   function paint(){
        clear();
        const narrow=width<580;
        const count=narrow?56:Math.min(155,Math.max(80,Math.round(width/9)));
@@ -83,24 +81,39 @@ class ScorchGlowingSparks extends HTMLElement {
        ctx.globalCompositeOperation="lighter";
        drawEmbers(ctx,particles,count,elapsed,width,height,focus);
        ctx.restore();
+   }
+   function tick(now){
+     frame=0;
+     if(!canRun()){last=0;return}
+     if(!last || now-last>=1000/30){
+       elapsed+=last ? Math.min(.1,(now-last)/1000) : 0;
+       last=now;
+       paint();
      }
      frame=requestAnimationFrame(tick);
    }
    function sync(){
      if(control){
        control.hidden=false;
-       control.disabled=motion.matches;
-       control.setAttribute("aria-pressed",String(enabled&&!motion.matches));
-       control.title=motion.matches?"Disabled by your reduced-motion preference":"Toggle ambient glowing sparks";
+       const state=!enabled?"Off":mayAnimate()?"On":"Still";
+       control.textContent="Glowing sparks: "+state;
+       control.setAttribute("aria-pressed",String(enabled&&mayAnimate()));
+       control.title=state==="Still"?"Motion is reduced. Click to animate the sparks for this visit.":"Toggle ambient glowing sparks";
      }
      if(canRun()){if(!frame)frame=requestAnimationFrame(tick);}
-     else {if(frame)cancelAnimationFrame(frame);frame=0;last=0;clear();}
+     else {if(frame)cancelAnimationFrame(frame);frame=0;last=0;if(canShow())paint();else clear();}
    }
    const toggle=()=>{
-     enabled=!enabled;
+     if(motion.matches && !animateAgainstPreference) {
+       enabled=true;
+       animateAgainstPreference=true;
+     } else {
+       enabled=!enabled;
+     }
      try{localStorage.setItem(preference,enabled?"on":"off")}catch{}
      sync();
    };
+   const motionChange=()=>{animateAgainstPreference=false;sync();};
    const measure=()=>{
      width=this.clientWidth;height=this.clientHeight;
      const ratio=Math.min(window.devicePixelRatio||1,1.5,1700/Math.max(1,width,height));
@@ -113,13 +126,13 @@ class ScorchGlowingSparks extends HTMLElement {
    const observer=window.IntersectionObserver?new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;sync()},{threshold:0}):null;
    observer?.observe(this);
    control?.addEventListener("click",toggle);
-   motion.addEventListener("change",sync);document.addEventListener("visibilitychange",sync);
+   motion.addEventListener("change",motionChange);document.addEventListener("visibilitychange",sync);
    measure();
    this.dispose=()=>{
      if(frame)cancelAnimationFrame(frame);
      resize?.disconnect();observer?.disconnect();window.removeEventListener("resize",measure);
      control?.removeEventListener("click",toggle);
-     motion.removeEventListener("change",sync);document.removeEventListener("visibilitychange",sync);
+     motion.removeEventListener("change",motionChange);document.removeEventListener("visibilitychange",sync);
      clear();
    };
  }
