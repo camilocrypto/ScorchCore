@@ -10,11 +10,13 @@ import { SurvivorLink } from "@/components/survivor/SurvivorLink";
 import { ConnectWallet } from "@/components/wallet";
 import { PUBLIC_NAV_ITEMS } from "@/lib/constants/routes";
 import { useWallet } from "@/lib/hooks/user/useWallet";
+import gachaStyles from "./HeaderGacha.module.css";
 import { ScorchNavLink } from "./ScorchNavLink";
 
 export const Header: React.FC = () => {
   const { isConnected } = useWallet();
   const pathname = usePathname();
+  const isHome = pathname === "/";
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [isDropdownOpen, setIsDropdownOpen] = useState(false);
 
@@ -51,13 +53,15 @@ export const Header: React.FC = () => {
 
   return (
     <header className="sticky top-0 z-40 w-full bg-linear-to-b from-black/95 via-black/78 to-black/20 backdrop-blur-md supports-backdrop-filter:bg-black/70">
-      <div className="container mx-auto flex h-20 items-center justify-between px-4">
+      <div
+        className={`container mx-auto flex h-20 items-center justify-between px-4 ${isHome ? gachaStyles.homeHeader : ""}`}
+      >
         {/* Logo */}
         <Link
           href="/"
           aria-label="ScorchCore Protocol"
           translate="no"
-          className="group flex items-center rounded-full outline-none focus-visible:ring-2 focus-visible:ring-orange-400/80 focus-visible:ring-offset-2 focus-visible:ring-offset-black"
+          className="group flex shrink-0 items-center rounded-full outline-none focus-visible:ring-2 focus-visible:ring-orange-400/80 focus-visible:ring-offset-2 focus-visible:ring-offset-black"
         >
           <Image
             src="/logo.png"
@@ -65,7 +69,7 @@ export const Header: React.FC = () => {
             width={56}
             height={56}
             priority
-            className="h-14 w-14 rounded-full object-cover shadow-[0_0_28px_rgba(240,106,18,0.34)] transition duration-200 group-hover:scale-[1.03] group-hover:shadow-[0_0_38px_rgba(247,198,90,0.42)]"
+            className={`h-14 w-14 rounded-full object-cover shadow-[0_0_28px_rgba(240,106,18,0.34)] transition duration-200 group-hover:scale-[1.03] group-hover:shadow-[0_0_38px_rgba(247,198,90,0.42)] ${isHome ? gachaStyles.homeLogo : ""}`}
           />
           <span className="sr-only">ScorchCore Protocol</span>
         </Link>
@@ -147,9 +151,33 @@ export const Header: React.FC = () => {
           )}
         </nav>
 
-        {/* Right side: Survivor, wallet and mobile toggle */}
-        <div className="flex shrink-0 items-center gap-2 sm:gap-3">
-          {pathname === "/" && <SurvivorLink />}
+        {/* Right side: games, wallet and mobile toggle */}
+        <div
+          className={`flex shrink-0 items-center gap-2 sm:gap-3 ${isHome ? gachaStyles.homeActions : ""}`}
+        >
+          {isHome && (
+            <>
+              <div className={gachaStyles.existingGame}>
+                <SurvivorLink />
+              </div>
+              <a
+                href="https://scorchcore-gachapon-petit.vercel.app/"
+                className={gachaStyles.gacha}
+                aria-label="Gacha: Play Gachapon Petit"
+                translate="no"
+              >
+                <Image
+                  src="/gacha/resonance-ticket.svg"
+                  alt=""
+                  width={500}
+                  height={108}
+                  loading="eager"
+                  unoptimized
+                  className={gachaStyles.gachaArt}
+                />
+              </a>
+            </>
+          )}
           <div className="hidden lg:block">
             <ConnectWallet />
           </div>

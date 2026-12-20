@@ -1,0 +1,78 @@
+.gacha {
+  display: inline-flex;
+  min-height: 48px;
+  width: 10.25rem;
+  flex: none;
+  align-items: center;
+  border-radius: 0.625rem;
+  transition: filter 160ms ease;
+}
+
+.gacha:hover,
+.gacha:focus-visible {
+  filter: brightness(1.18);
+}
+
+.gacha:focus-visible {
+  outline: 2px solid #dfbfff;
+  outline-offset: 2px;
+}
+
+.gachaArt {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.existingGame {
+  display: contents;
+}
+
+@media (max-width: 639px) {
+  .gacha {
+    width: 8rem;
+  }
+}
+
+@media (max-width: 420px) {
+  .homeHeader {
+    padding-inline: 0.75rem;
+  }
+
+  .homeHeader .homeLogo {
+    width: 2.75rem;
+    height: 2.75rem;
+  }
+
+  .gacha {
+    width: 7rem;
+  }
+
+  .existingGame > a > img {
+    width: 75px;
+  }
+}
+
+@media (max-width: 360px) {
+  .homeHeader {
+    padding-inline: 0.5rem;
+  }
+
+  .homeActions {
+    gap: 0.375rem;
+  }
+
+  .gacha {
+    width: 6.25rem;
+  }
+
+  .existingGame > a > img {
+    width: 68px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gacha {
+    transition: none;
+  }
+}
