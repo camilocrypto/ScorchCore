@@ -32,18 +32,18 @@ function drawEmbers(ctx,motes,count,t,w,h,gate){
  const gateWidth=Math.max(1,gate.w), gateHeight=Math.max(1,gate.h);
  for(let i=0;i<count;i++){
    const p=motes[i], depth=(p.size-.5)/1.3;
-   // A 1–2 px hot core and a tight halo. Each spark starts at the floor,
+   // A bright 2–3 px hot core and a tight halo. Each spark starts at the floor,
    // crosses the room in 7–13 seconds and fades before recycling.
    const duration=13-6*depth;
    const d=(p.y+t/duration)%1;
    const x=p.x*w+Math.sin(d*6+p.phase)*drift;
    const y=h*(.99-.98*d);
-   const r=unit*(3.5+1.75*depth);
+   const r=unit*(6.1+3.0*depth);
    const fade=Math.min(1,d*24,(1-d)*10);
    const flicker=.85+.15*Math.sin(t*5+p.phase);
-   // Dim across the geode rather than painting a hard-edged hole around it.
+   // Keep the center readable without hiding the sparks against the artwork.
    const distance=Math.hypot((x-gate.x)/gateWidth,(y-gate.y)/gateHeight);
-   const focus=.12+.88*Math.min(1,Math.max(0,(distance-.4)*2));
+   const focus=.62+.38*Math.min(1,Math.max(0,(distance-.4)*2));
    ctx.globalAlpha=fade*flicker*focus;
    ctx.drawImage(p.violet?violet:gold,x-r,y-r,2*r,2*r);
  }
@@ -77,7 +77,7 @@ class ScorchGlowingSparks extends HTMLElement {
        last=now;
        clear();
        const narrow=width<580;
-       const count=narrow?42:Math.min(155,Math.max(58,Math.round(width/10)));
+       const count=narrow?56:Math.min(155,Math.max(80,Math.round(width/9)));
        const focus={x:width*(narrow ? .5:.51),y:height*(narrow ? .53:.48),w:width*(narrow ? .28:.25),h:height*.24};
        ctx.save();
        ctx.globalCompositeOperation="lighter";
