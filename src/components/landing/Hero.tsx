@@ -215,9 +215,9 @@ export default function Hero() {
           {createElement("scorch-glowing-sparks")}
         </div>
 
-        <Script src="/glowing-sparks.mjs?v=2" type="module" strategy="afterInteractive" />
+        <Script src="/glowing-sparks.mjs?v=3" type="module" strategy="afterInteractive" />
         <button hidden type="button" data-toggle-sparks="" aria-pressed="false"
-          className="absolute bottom-3 left-3 z-40 min-h-11 rounded border border-white/35 bg-black/70 px-2 text-xs text-white focus-visible:outline-2 focus-visible:outline-amber-200">
+          className="absolute left-4 top-24 z-40 min-h-11 rounded border border-amber-200/55 bg-black/85 px-3 text-xs font-semibold text-amber-50 focus-visible:outline-2 focus-visible:outline-amber-200">
           Glowing sparks
         </button>
 
