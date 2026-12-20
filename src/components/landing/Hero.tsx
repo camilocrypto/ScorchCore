@@ -3,9 +3,9 @@
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import Image from "next/image";
-import { useEffect, useRef } from "react";
+import Script from "next/script";
+import { createElement, useEffect, useRef } from "react";
 
-const emberCount = 22;
 const runeMarks = ["ᚠ", "ᚱ", "ᚲ", "ᚷ", "ᛟ", "ᛞ"];
 
 export default function Hero() {
@@ -111,7 +111,7 @@ export default function Hero() {
           )
           .to(
             particles,
-            { opacity: 0.75, y: -72, duration: 0.6, ease: "none" },
+            { opacity: 0.85, duration: 0.6, ease: "none" },
             0.08,
           )
           .to(
@@ -175,6 +175,7 @@ export default function Hero() {
     >
       <div
         ref={frameRef}
+        data-sparks-scene=""
         className="scorch-hero sticky top-0 flex min-h-[100svh] items-center justify-center overflow-hidden bg-deep-abyss px-4 pt-24"
       >
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_48%,rgba(6,45,55,0.5)_0%,rgba(2,15,18,0.56)_30%,rgba(0,0,0,0.96)_72%)]" />
@@ -211,10 +212,14 @@ export default function Hero() {
           className="scorch-hero__embers absolute inset-0 z-10"
           aria-hidden="true"
         >
-          {Array.from({ length: emberCount }, (_, index) => (
-            <span key={`ember-${index + 1}`} />
-          ))}
+          {createElement("scorch-glowing-sparks")}
         </div>
+
+        <Script src="/glowing-sparks.mjs" type="module" strategy="afterInteractive" />
+        <button hidden type="button" data-toggle-sparks="" aria-pressed="false"
+          className="absolute bottom-3 left-3 z-40 min-h-11 rounded border border-white/35 bg-black/70 px-2 text-xs text-white focus-visible:outline-2 focus-visible:outline-amber-200">
+          Glowing sparks
+        </button>
 
         <div className="absolute inset-0 z-10 opacity-45" aria-hidden="true">
           <div className="scorch-hero__circuit scorch-hero__circuit--left" />
