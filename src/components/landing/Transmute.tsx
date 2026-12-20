@@ -4,6 +4,7 @@ import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
+import ScorchEnergy from "@/components/ui/ScorchEnergy";
 import ForgeDemo from "./forge-demo/ForgeDemo";
 
 type TransmuteProps = {
@@ -124,6 +125,8 @@ export default function Transmute({
           className="h-full w-full object-cover"
         />
       </div>
+
+      <ScorchEnergy className="z-1" />
 
       <div className="transmute-stage relative z-2 mx-auto flex min-h-svh w-full max-w-4xl flex-col items-center justify-center px-5 py-20 md:px-8 md:py-24">
         {demoStarted ? (

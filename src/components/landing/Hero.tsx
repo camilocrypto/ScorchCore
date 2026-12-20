@@ -4,8 +4,8 @@ import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import Image from "next/image";
 import { useEffect, useRef } from "react";
+import ScorchEnergy from "@/components/ui/ScorchEnergy";
 
-const emberCount = 22;
 const runeMarks = ["ᚠ", "ᚱ", "ᚲ", "ᚷ", "ᛟ", "ᛞ"];
 
 export default function Hero() {
@@ -109,11 +109,7 @@ export default function Hero() {
             },
             0.08,
           )
-          .to(
-            particles,
-            { opacity: 0.75, y: -72, duration: 0.6, ease: "none" },
-            0.08,
-          )
+          .to(particles, { opacity: 0.75, duration: 0.6, ease: "none" }, 0.08)
           .to(
             eclipse,
             {
@@ -159,7 +155,7 @@ export default function Hero() {
         });
         gsap.set(frame, { opacity: 1 });
         if (sideRocks) gsap.set(sideRocks, { opacity: 0.85, scale: 1 });
-        if (particles) gsap.set(particles, { opacity: 0.75, y: 0 });
+        if (particles) gsap.set(particles, { opacity: 0.94, y: 0 });
       });
 
       return () => media.revert();
@@ -208,12 +204,10 @@ export default function Hero() {
 
         <div
           ref={particlesRef}
-          className="scorch-hero__embers absolute inset-0 z-10"
+          className="scorch-hero__embers pointer-events-none absolute inset-0 z-[21]"
           aria-hidden="true"
         >
-          {Array.from({ length: emberCount }, (_, index) => (
-            <span key={`ember-${index + 1}`} />
-          ))}
+          <ScorchEnergy />
         </div>
 
         <div className="absolute inset-0 z-10 opacity-45" aria-hidden="true">

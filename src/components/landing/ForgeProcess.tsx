@@ -4,6 +4,7 @@ import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import Image from "next/image";
 import { useEffect, useRef } from "react";
+import ScorchEnergy from "@/components/ui/ScorchEnergy";
 
 const assets = {
   comparison: {
@@ -334,6 +335,7 @@ export default function ForgeProcess() {
       ref={sectionRef}
       className="forge-process-section alchemy-copy relative bg-deep-abyss text-white"
     >
+      <ScorchEnergy sticky className="opacity-80" />
       <div className="forge-process-intro hidden md:block">
         <div className="mx-auto flex w-full max-w-7xl flex-col justify-start px-8 pb-2 pt-24">
           <div className="mx-auto max-w-3xl text-center">

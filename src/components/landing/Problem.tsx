@@ -4,6 +4,7 @@ import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import Image from "next/image";
 import { useEffect, useRef } from "react";
+import ScorchEnergy from "@/components/ui/ScorchEnergy";
 
 const sceneAssets = {
   background: {
@@ -193,6 +194,8 @@ export default function Problem() {
           className="problem-orb-layer z-8"
         />
 
+        <ScorchEnergy className="z-8 opacity-55" />
+
         <div
           ref={copyRef}
           className="problem-copy pointer-events-none relative z-9 mx-auto flex min-h-screen w-full max-w-7xl flex-col justify-center px-5 py-28 md:px-8"
@@ -211,18 +214,18 @@ export default function Problem() {
               <span className="problem-card-kicker">Eco-Silence</span>
               <h3 className="alchemy-heading">Abandoned momentum</h3>
               <p>
-                The void left by abandoned projects: NFTs with untapped potential,
-                stripped of purpose and reduced to “silent data” drifting across the blockchain.
+                The void left by abandoned projects: NFTs with untapped
+                potential, stripped of purpose and reduced to “silent data”
+                drifting across the blockchain.
               </p>
             </article>
             <article className="problem-card problem-card-right">
               <span className="problem-card-kicker">Eco-Stasis</span>
               <h3 className="alchemy-heading">Dormant potential</h3>
               <p>
-                Thousands of Axies remain dormant, not dead, but suspended
-                in a forgotten state—held in cold storage as their hidden power waits
+                Thousands of Axies remain dormant, not dead, but suspended in a
+                forgotten state—held in cold storage as their hidden power waits
                 for the catalyst that will awaken it.
-
               </p>
             </article>
           </div>
