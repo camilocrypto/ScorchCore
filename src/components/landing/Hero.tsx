@@ -175,7 +175,6 @@ export default function Hero() {
     >
       <div
         ref={frameRef}
-        data-sparks-scene=""
         className="scorch-hero sticky top-0 flex min-h-[100svh] items-center justify-center overflow-hidden bg-deep-abyss px-4 pt-24"
       >
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_48%,rgba(6,45,55,0.5)_0%,rgba(2,15,18,0.56)_30%,rgba(0,0,0,0.96)_72%)]" />
@@ -215,11 +214,7 @@ export default function Hero() {
           {createElement("scorch-glowing-sparks")}
         </div>
 
-        <Script src="/glowing-sparks.mjs?v=3" type="module" strategy="afterInteractive" />
-        <button hidden type="button" data-toggle-sparks="" aria-pressed="false"
-          className="absolute left-4 top-24 z-40 min-h-11 rounded border border-amber-200/55 bg-black/85 px-3 text-xs font-semibold text-amber-50 focus-visible:outline-2 focus-visible:outline-amber-200">
-          Glowing sparks
-        </button>
+        <Script src="/glowing-sparks.mjs?v=4" type="module" strategy="afterInteractive" />
 
         <div className="absolute inset-0 z-10 opacity-45" aria-hidden="true">
           <div className="scorch-hero__circuit scorch-hero__circuit--left" />
