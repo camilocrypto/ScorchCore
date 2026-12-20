@@ -53,7 +53,7 @@ export default function Hero() {
         gsap.set(stoneImage, { opacity: 0.78 });
         gsap.set(eclipse, { opacity: 0 });
         if (sideRocks) gsap.set(sideRocks, { opacity: 0.76 });
-        if (particles) gsap.set(particles, { opacity: 0.18 });
+        if (particles) gsap.set(particles, { opacity: 0.85 });
         return;
       }
 
@@ -209,13 +209,13 @@ export default function Hero() {
 
         <div
           ref={particlesRef}
-          className="scorch-hero__embers absolute inset-0 z-10"
+          className="scorch-hero__embers pointer-events-none absolute inset-0 z-[26]"
           aria-hidden="true"
         >
           {createElement("scorch-glowing-sparks")}
         </div>
 
-        <Script src="/glowing-sparks.mjs" type="module" strategy="afterInteractive" />
+        <Script src="/glowing-sparks.mjs?v=2" type="module" strategy="afterInteractive" />
         <button hidden type="button" data-toggle-sparks="" aria-pressed="false"
           className="absolute bottom-3 left-3 z-40 min-h-11 rounded border border-white/35 bg-black/70 px-2 text-xs text-white focus-visible:outline-2 focus-visible:outline-amber-200">
           Glowing sparks
