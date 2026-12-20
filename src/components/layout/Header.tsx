@@ -161,7 +161,7 @@ export const Header: React.FC = () => {
                 <SurvivorLink />
               </div>
               <a
-                href="https://scorchcore-gachapon-petit.vercel.app/"
+                href="https://gacha.scorchcore.xyz/"
                 className={gachaStyles.gacha}
                 aria-label="Gacha: Play Gachapon Petit"
                 translate="no"
